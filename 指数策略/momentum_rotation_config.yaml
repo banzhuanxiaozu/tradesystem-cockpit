@@ -1,0 +1,42 @@
+# ETF 动量轮动策略 v2 配置
+# 纯权益结构
+
+# 动量
+momentum_lookback: 144
+momentum_52w_lookback: 252
+momentum_return_weight: 0.6
+momentum_52w_weight: 0.4
+min_momentum_score: 0.0
+
+# 筛选
+max_positions: 5
+corr_window: 60
+corr_threshold: 0.9
+
+# 地域分散
+max_a_share: 3
+max_hk: 1
+max_overseas: 1
+
+# 权重
+weight_method: "inverse_vol"   # equal_weight / inverse_vol
+vol_window: 22
+max_weight_cap: 0.5
+
+# 止损
+stop_ma_window: 55
+stop_rank_percentile: 0.30
+
+# 调仓
+rebalance_freq: "weekly"       # daily / weekly / monthly
+rebalance_day: 4               # 0=周一, 4=周五
+
+# 交易成本
+commission_rate: 0.0002
+
+# 数据要求
+min_history_days: 252
+
+# 路径
+universe_file: "etf_universe.csv"
+data_dir: "processed_data"

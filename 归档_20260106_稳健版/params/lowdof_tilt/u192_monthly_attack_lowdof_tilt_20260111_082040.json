@@ -1,0 +1,122 @@
+{
+  "name": "U192-monthly-attack-lowdof-macro-tilt",
+  "created_at": "2026-01-11 08:20:40",
+  "base_params": "归档_20260106_稳健版/params/u192_monthly_attack_core1_corr098_fee1bp.json",
+  "trades": "归档_20260106_稳健版/trades/交易明细_generated_position_fee1bp_to20260109.xlsx",
+  "processed_dir": "指数策略/processed_data",
+  "macro": {
+    "trend_liquidity": "总量策略/data/market_indicators/trend_liquidity_ratio_latest.pkl",
+    "trend_liquidity_kama": "总量策略/data/market_indicators/trend_liquidity_ratio_kama_latest.pkl",
+    "kama_low_z": -0.8,
+    "kama_high_z": 0.8,
+    "kama_slope_days": 20
+  },
+  "tilt": {
+    "lambda": 0.2,
+    "beta_te": 0.0,
+    "beta_lr": -0.5,
+    "sign_meta": {
+      "trend_features": [
+        "mom120",
+        "mom20",
+        "pos20_share",
+        "pos50_share",
+        "pos_flip50",
+        "poshold"
+      ],
+      "effectiveness_features": [
+        "str_mean",
+        "str_n",
+        "str_tstat",
+        "str_win"
+      ],
+      "liquidity_features": [
+        "amt_ratio",
+        "liquidity"
+      ],
+      "risk_features": [
+        "crowding",
+        "vol60"
+      ]
+    }
+  },
+  "windows": {
+    "train": "2019-01-01..2021-12-31",
+    "val": "2022-01-01..2023-12-31",
+    "test": "2024-01-01..2025-12-31",
+    "eval": "2022-01-01..2026-01-09"
+  },
+  "scenario": {
+    "name": "val_calmar",
+    "description": "val_calmar",
+    "train_cagr_tol": 0.0,
+    "train_dd_worse": 0.03,
+    "val_cagr_tol": 0.0,
+    "val_dd_worse": 0.03,
+    "pick_mode": "val_calmar"
+  },
+  "best_score": 1.5498494445657764,
+  "best_row": {
+    "lambda": 0.2,
+    "beta_te": 0.0,
+    "beta_lr": -0.5,
+    "train_cagr": 0.10963811154785175,
+    "train_max_drawdown": -0.09295375224764735,
+    "train_calmar": 1.1794909715506043,
+    "train_trades": 139,
+    "train_turnover": 1.0571428571428572,
+    "val_cagr": 0.10365537346256692,
+    "val_max_drawdown": -0.06688093080654567,
+    "val_calmar": 1.5498494445657764,
+    "val_trades": 102,
+    "val_turnover": 0.8695652173913043,
+    "train_feasible": true,
+    "val_feasible": true
+  },
+  "baseline_eval": {
+    "metrics": {
+      "total_return": 1.4064543005627717,
+      "cagr": 0.24438408478466433,
+      "max_drawdown": -0.10526842680499626,
+      "calmar": 2.3215326019583427,
+      "ulcer_index": 0.04891938581253539,
+      "max_tuw_days": 230.0,
+      "avg_tuw_days": 28.575757575757574,
+      "recovery_days_from_trough": 95.0,
+      "tuw_days_peak_to_recover": 172.0
+    },
+    "trades": 217,
+    "turnover": 0.8958333333333334
+  },
+  "candidate_eval": {
+    "metrics": {
+      "total_return": 1.2371197425188494,
+      "cagr": 0.2219818408633436,
+      "max_drawdown": -0.1009845104103545,
+      "calmar": 2.198177125990033,
+      "ulcer_index": 0.045187789780078313,
+      "max_tuw_days": 209.0,
+      "avg_tuw_days": 30.516129032258064,
+      "recovery_days_from_trough": 21.0,
+      "tuw_days_peak_to_recover": 24.0
+    },
+    "trades": 216,
+    "turnover": 0.9375
+  },
+  "candidate_test": {
+    "metrics": {
+      "total_return": 0.8840312427562207,
+      "cagr": 0.37349493633131425,
+      "max_drawdown": -0.10008260897933907,
+      "calmar": 3.731866506481841,
+      "ulcer_index": 0.06030953770555251,
+      "max_tuw_days": 140.0,
+      "avg_tuw_days": 28.8125,
+      "recovery_days_from_trough": 24.0,
+      "tuw_days_peak_to_recover": 101.0
+    },
+    "trades": 106,
+    "turnover": 1.0
+  },
+  "report_xlsx": "归档_20260106_稳健版/xlsx/lowdof_tilt/u192_monthly_attack_lowdof_tilt_20260111_082040.xlsx"
+}

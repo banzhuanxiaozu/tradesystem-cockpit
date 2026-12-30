@@ -1,0 +1,51 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+statsmodels
+
+# Visualization
+matplotlib
+seaborn
+mplfinance
+plotly
+
+# GUI frameworks and helpers
+PyQt6
+PyQt5
+
+# Data access and utilities
+requests
+openpyxl
+akshare
+tushare
+tinyshare
+pyarrow
+psutil
+tqdm
+joblib
+networkx
+shapely
+pyclipper
+pyautogui
+pyperclip
+
+# Computer vision / OCR runtime
+opencv-python
+onnxruntime
+Pillow
+
+# Machine learning / acceleration
+torch
+numba
+pynvml
+hmmlearn
+
+# Web apps / services
+Flask
+streamlit
+fastapi
+uvicorn
+
+# API SDKs
+cozepy

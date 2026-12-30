@@ -1,0 +1,77 @@
+{
+  "name": "U192-monthly-period_end-valSelect(robust_calmar)",
+  "created_at": "2026-01-12 07:48:48",
+  "universe_source": {
+    "type": "trades_xlsx_all_codes",
+    "file": "归档_20260106_稳健版/trades/交易明细_generated_position_fee1bp_to20260109.xlsx"
+  },
+  "pool_size": 4,
+  "frequency": "monthly",
+  "rebalance_timing": "period_end",
+  "portfolio": {
+    "mode": "eqw_rebalance",
+    "cash_annual_rate": 0.015,
+    "single_side_fee": 0.0001,
+    "catchup_entry": true
+  },
+  "selection": {
+    "core_slots": 1,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "min_hold_rebalances": 2,
+    "corr_lookback": 120,
+    "corr_threshold": 0.98,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 1095,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "candidate_pool": {
+      "enabled": true,
+      "pool_size": 50,
+      "method": "effectiveness_rank",
+      "min_trades": 10,
+      "max_stale_days": 10,
+      "min_close_obs": 252,
+      "min_expect": 0.007,
+      "min_tstat": 2.0,
+      "w_eff": 0.65,
+      "effectiveness_rank_weights": {
+        "str_mean": 0.4,
+        "str_tstat": 0.3,
+        "str_win": 0.2,
+        "str_n": 0.1
+      }
+    },
+    "weights": {
+      "poshold": 0.03128944747790452,
+      "pos50_share": 0.09321333381779673,
+      "pos20_share": 0.19274399578185947,
+      "pos_flip50": 0.17761756895460726,
+      "mom120": 0.015453865380593432,
+      "mom20": 0.028727005751398874,
+      "liquidity": 0.08572549766273457,
+      "amt_ratio": 0.11872127107749467,
+      "crowding": 0.05803873673246081,
+      "vol60": 0.013763659111627465,
+      "str_mean": 0.0012220942821419864,
+      "str_tstat": 0.008344263504358598,
+      "str_win": 0.07913280824267278,
+      "str_n": 0.0960064522223488
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/wf_valSelect_192_monthly_period_end_20260112_074848.xlsx",
+    "sheet": "weights"
+  },
+  "windows": {
+    "train": "2019-01-01..2021-12-31",
+    "val": "2022-01-01..2023-12-31",
+    "test": "2024-01-01..2025-12-31"
+  }
+}

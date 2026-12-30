@@ -1,0 +1,13 @@
+{
+  "w_trend": 1.5,
+  "w_maadx": 1.0,
+  "w_liq": 0.0,
+  "adx_mr_max": 25.0,
+  "overbought_th": 2.0,
+  "overbought_penalty": 0.0,
+  "oversold_bonus1": 10.0,
+  "oversold_bonus2": 20.0,
+  "smooth_score": true,
+  "enter_th": 70.0,
+  "exit_th": 45.0
+}

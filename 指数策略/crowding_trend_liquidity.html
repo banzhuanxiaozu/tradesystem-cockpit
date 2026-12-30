@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>趋势流动性比例监控</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'SimHei', Arial, sans-serif;
+            background-color: #FFFBE6;
+            color: #333;
+        }
+
+        #app {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #F5F5F5;
+            border-bottom: 2px solid #E0E0E0;
+            padding: 18px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 13px;
+            color: #666;
+            margin-top: 6px;
+        }
+
+        header .actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            border: none;
+            border-radius: 4px;
+            padding: 8px 16px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        button.primary {
+            background-color: #FFB74D;
+            color: #333;
+        }
+
+        button.secondary {
+            background-color: #E0E0E0;
+            color: #333;
+        }
+
+        button:hover {
+            transform: translateY(-1px);
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        main {
+            flex: 1;
+            padding: 20px 24px 30px;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 18px;
+        }
+
+        #sidebar {
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 18px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        #controls h2,
+        #insights h2 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        label {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 4px;
+        }
+
+        input[type="date"] {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #CCC;
+            border-radius: 4px;
+            background: #FFF;
+            font-size: 13px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 8px;
+        }
+
+        #status {
+            font-size: 12px;
+            color: #999;
+            margin-top: 8px;
+        }
+
+        #metric-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .metric-card {
+            background: #FFF;
+            border: 1px solid #E0E0E0;
+            border-radius: 6px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .metric-card span.label {
+            font-size: 12px;
+            color: #777;
+        }
+
+        .metric-card span.value {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .metric-card span.delta {
+            font-size: 12px;
+            color: #388E3C;
+        }
+
+        .metric-card span.delta.negative {
+            color: #D84315;
+        }
+
+        #trend-chart {
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid #E0E0E0;
+            border-radius: 10px;
+            padding: 18px;
+            min-height: 520px;
+            position: relative;
+        }
+
+        #chart {
+            width: 100%;
+            height: 460px;
+        }
+
+        #loading-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 251, 230, 0.85);
+            font-size: 15px;
+            color: #666;
+            letter-spacing: 1px;
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        #loading-overlay.visible {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        footer {
+            padding: 12px 24px;
+            border-top: 2px solid #E0E0E0;
+            background: #F5F5F5;
+            font-size: 12px;
+            color: #777;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        footer span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        @media (max-width: 1200px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            #sidebar {
+                flex-direction: row;
+                gap: 16px;
+            }
+
+            #metric-cards {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (max-width: 800px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            main {
+                padding: 16px;
+            }
+
+            #sidebar {
+                flex-direction: column;
+            }
+
+            #metric-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div>
+                <h1>趋势流动性比例监控</h1>
+                <p>实时追踪趋势资金活跃度，辅助判断市场拥挤与退潮状态</p>
+            </div>
+            <div class="actions">
+                <button id="refresh-btn" class="primary">刷新数据</button>
+                <button id="reset-btn" class="secondary">重置筛选</button>
+            </div>
+        </header>
+
+        <main>
+            <aside id="sidebar">
+                <section id="controls">
+                    <h2>筛选条件</h2>
+                    <div class="control-group">
+                        <div>
+                            <label for="start-date">开始日期</label>
+                            <input type="date" id="start-date">
+                        </div>
+                        <div>
+                            <label for="end-date">结束日期</label>
+                            <input type="date" id="end-date">
+                        </div>
+                        <div class="button-group">
+                            <button id="apply-range" class="primary">应用区间</button>
+                            <button id="clear-range" class="secondary">清空</button>
+                        </div>
+                        <div id="status">等待加载数据...</div>
+                    </div>
+                </section>
+
+                <section id="insights">
+                    <h2>关键指标</h2>
+                    <div id="metric-cards">
+                        <div class="metric-card">
+                            <span class="label">最新比例</span>
+                            <span class="value" id="metric-latest">--</span>
+                            <span class="delta" id="metric-latest-change">--</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="label">相对昨日</span>
+                            <span class="value" id="metric-day-diff">--</span>
+                            <span class="delta" id="metric-day-diff-rate">--</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="label">5日均值</span>
+                            <span class="value" id="metric-ma5">--</span>
+                            <span class="delta" id="metric-ma5-span">--</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="label">近20日波动</span>
+                            <span class="value" id="metric-volatility">--</span>
+                            <span class="delta" id="metric-volatility-desc">--</span>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+
+            <section id="trend-chart">
+                <div id="chart"></div>
+                <div id="loading-overlay">数据加载中...</div>
+            </section>
+        </main>
+
+        <footer>
+            <span>数据来源：趋势流动性比例最新快照</span>
+            <span id="last-updated">最近更新时间：--</span>
+        </footer>
+    </div>
+
+    <script>
+        const chartContainer = document.getElementById('chart');
+        const loadingOverlay = document.getElementById('loading-overlay');
+        const statusEl = document.getElementById('status');
+        const lastUpdatedEl = document.getElementById('last-updated');
+
+        const metricLatest = document.getElementById('metric-latest');
+        const metricLatestChange = document.getElementById('metric-latest-change');
+        const metricDayDiff = document.getElementById('metric-day-diff');
+        const metricDayDiffRate = document.getElementById('metric-day-diff-rate');
+        const metricMA5 = document.getElementById('metric-ma5');
+        const metricMA5Span = document.getElementById('metric-ma5-span');
+        const metricVolatility = document.getElementById('metric-volatility');
+        const metricVolatilityDesc = document.getElementById('metric-volatility-desc');
+
+        const startInput = document.getElementById('start-date');
+        const endInput = document.getElementById('end-date');
+
+        const refreshBtn = document.getElementById('refresh-btn');
+        const resetBtn = document.getElementById('reset-btn');
+        const applyRangeBtn = document.getElementById('apply-range');
+        const clearRangeBtn = document.getElementById('clear-range');
+
+        const chart = echarts.init(chartContainer);
+
+        function showLoading(show) {
+            if (show) {
+                loadingOverlay.classList.add('visible');
+            } else {
+                loadingOverlay.classList.remove('visible');
+            }
+        }
+
+        function formatNumber(num, digits = 2) {
+            if (num === null || num === undefined || Number.isNaN(num)) {
+                return '--';
+            }
+            return Number(num).toFixed(digits);
+        }
+
+        function updateMetrics(dates, values) {
+            if (!dates.length || !values.length) {
+                metricLatest.textContent = '--';
+                metricLatestChange.textContent = '--';
+                metricDayDiff.textContent = '--';
+                metricDayDiffRate.textContent = '--';
+                metricMA5.textContent = '--';
+                metricMA5Span.textContent = '--';
+                metricVolatility.textContent = '--';
+                metricVolatilityDesc.textContent = '--';
+                return;
+            }
+
+            const latestVal = values[values.length - 1];
+            const prevVal = values.length > 1 ? values[values.length - 2] : null;
+
+            metricLatest.textContent = `${formatNumber(latestVal)}%`;
+            metricLatestChange.textContent = prevVal !== null
+                ? `较前日 ${formatNumber(latestVal - prevVal)}%`
+                : '--';
+            metricLatestChange.className = `delta ${latestVal >= prevVal ? '' : 'negative'}`;
+
+            if (prevVal !== null) {
+                const diff = latestVal - prevVal;
+                const diffPercent = prevVal !== 0 ? (diff / prevVal) * 100 : null;
+
+                metricDayDiff.textContent = `${formatNumber(diff)}%`;
+                metricDayDiff.className = `value ${diff >= 0 ? '' : 'negative'}`;
+
+                metricDayDiffRate.textContent = diffPercent !== null
+                    ? `${formatNumber(diffPercent)}%`
+                    : '--';
+                metricDayDiffRate.className = `delta ${diff >= 0 ? '' : 'negative'}`;
+            } else {
+                metricDayDiff.textContent = '--';
+                metricDayDiffRate.textContent = '--';
+            }
+
+            const windowMA = (windowSize) => {
+                if (values.length < windowSize) {
+                    return null;
+                }
+                const slice = values.slice(-windowSize);
+                const avg = slice.reduce((sum, val) => sum + val, 0) / windowSize;
+                return avg;
+            };
+
+            const ma5 = windowMA(5);
+            if (ma5 !== null) {
+                metricMA5.textContent = `${formatNumber(ma5)}%`;
+                metricMA5Span.textContent = `与最新值差异 ${formatNumber(latestVal - ma5)}%`;
+                metricMA5Span.className = `delta ${latestVal >= ma5 ? '' : 'negative'}`;
+            } else {
+                metricMA5.textContent = '--';
+                metricMA5Span.textContent = '--';
+            }
+
+            const recentWindow = values.slice(-20);
+            if (recentWindow.length > 1) {
+                const mean = recentWindow.reduce((sum, val) => sum + val, 0) / recentWindow.length;
+                const variance = recentWindow.reduce((sum, val) => sum + Math.pow(val - mean, 2), 0) / (recentWindow.length - 1);
+                const stdev = Math.sqrt(variance);
+                metricVolatility.textContent = `${formatNumber(stdev)}%`;
+                const desc = stdev > 5 ? '波动偏大' : stdev > 3 ? '波动适中' : '波动平稳';
+                metricVolatilityDesc.textContent = desc;
+                metricVolatilityDesc.className = `delta ${stdev > 5 ? 'negative' : ''}`;
+            } else {
+                metricVolatility.textContent = '--';
+                metricVolatilityDesc.textContent = '--';
+            }
+        }
+
+        let fullSeries = { dates: [], values: [] };
+
+        function updateChart(dates, values) {
+            fullSeries = { dates, values };
+            const option = {
+                backgroundColor: 'rgba(255, 255, 255, 0)',
+                tooltip: {
+                    trigger: 'axis',
+                    valueFormatter: (value) => `${formatNumber(value)}%`
+                },
+                toolbox: {
+                    right: 20,
+                    feature: {
+                        saveAsImage: {
+                            title: '保存图片',
+                            backgroundColor: '#FFFBE6'
+                        },
+                        dataZoom: {
+                            title: {
+                                zoom: '区域缩放',
+                                back: '还原缩放'
+                            }
+                        },
+                        restore: {
+                            title: '还原'
+                        }
+                    }
+                },
+                xAxis: {
+                    type: 'category',
+                    boundaryGap: false,
+                    data: dates,
+                    axisLabel: {
+                        formatter: (value) => value,
+                        fontSize: 10,
+                        color: '#555'
+                    }
+                },
+                yAxis: {
+                    type: 'value',
+                    name: '趋势流动性比例(%)',
+                    axisLabel: {
+                        formatter: (value) => `${formatNumber(value)}%`
+                    },
+                    splitLine: {
+                        lineStyle: {
+                            color: '#E0E0E0',
+                            type: 'dashed'
+                        }
+                    }
+                },
+                dataZoom: [
+                    {
+                        type: 'inside',
+                        start: 80,
+                        end: 100
+                    },
+                    {
+                        show: true,
+                        start: 80,
+                        end: 100,
+                        height: 20,
+                        bottom: 12
+                    }
+                ],
+                graphic: [
+                    {
+                        type: 'text',
+                        left: 'center',
+                        top: 'middle',
+                        style: {
+                            text: '搬砖小组',
+                            fontSize: 60,
+                            fontWeight: 'bold',
+                            fill: 'rgba(0, 0, 0, 0.05)'
+                        },
+                        silent: true
+                    }
+                ],
+                series: [
+                    {
+                        name: '趋势流动性比例',
+                        type: 'line',
+                        smooth: true,
+                        symbol: 'circle',
+                        symbolSize: 6,
+                        itemStyle: {
+                            color: '#ff7043'
+                        },
+                        lineStyle: {
+                            width: 2.5,
+                            color: '#ff7043'
+                        },
+                        areaStyle: {
+                            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                { offset: 0, color: 'rgba(255, 112, 67, 0.35)' },
+                                { offset: 1, color: 'rgba(255, 112, 67, 0)' }
+                            ])
+                        },
+                        data: values
+                    }
+                ],
+                dataZoom: [
+                    {
+                        type: 'inside',
+                        start: 100,
+                        end: 100
+                    },
+                    {
+                        type: 'slider',
+                        start: 100,
+                        end: 100,
+                        bottom: 0
+                    }
+                ]
+            };
+
+            chart.setOption(option, true);
+            applyLastYearView();
+        }
+
+        async function fetchData(params = {}) {
+            try {
+                showLoading(true);
+                statusEl.textContent = '数据加载中...';
+
+                const query = new URLSearchParams();
+                if (params.start_date) query.append('start_date', params.start_date);
+                if (params.end_date) query.append('end_date', params.end_date);
+
+                const response = await fetch(`/api/trend_liquidity_ratio?${query.toString()}`);
+                if (!response.ok) {
+                    const error = await response.json().catch(() => ({}));
+                    throw new Error(error.message || '接口响应异常');
+                }
+
+                const payload = await response.json();
+                if (payload.status !== 'success') {
+                    throw new Error(payload.message || '数据加载失败');
+                }
+
+                const { dates, values } = payload.data;
+                updateChart(dates, values);
+                updateMetrics(dates, values);
+
+                if (payload.latest && payload.latest.date) {
+                    lastUpdatedEl.textContent = `最近更新时间：${payload.latest.date}`;
+                } else {
+                    lastUpdatedEl.textContent = '最近更新时间：--';
+                }
+
+                statusEl.textContent = `共加载 ${dates.length} 条记录`;
+            } catch (error) {
+                console.error(error);
+                statusEl.textContent = `加载失败：${error.message}`;
+                updateChart([], []);
+                updateMetrics([], []);
+                lastUpdatedEl.textContent = '最近更新时间：--';
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        function resetInputs() {
+            startInput.value = '';
+            endInput.value = '';
+        }
+
+        refreshBtn.addEventListener('click', () => {
+            fetchData({
+                start_date: startInput.value || undefined,
+                end_date: endInput.value || undefined
+            });
+        });
+
+        resetBtn.addEventListener('click', () => {
+            resetInputs();
+            fetchData();
+        });
+
+        applyRangeBtn.addEventListener('click', () => {
+            fetchData({
+                start_date: startInput.value || undefined,
+                end_date: endInput.value || undefined
+            });
+        });
+
+        clearRangeBtn.addEventListener('click', () => {
+            resetInputs();
+            fetchData();
+        });
+
+        function setDefaultRangeFiveYears() {
+            const today = new Date();
+            const endStr = today.toISOString().slice(0, 10);
+            const start = new Date();
+            start.setDate(start.getDate() - 365 * 5);
+            const startStr = start.toISOString().slice(0, 10);
+            startInput.value = startStr;
+            endInput.value = endStr;
+        }
+
+        function applyLastYearView() {
+            if (!fullSeries.dates.length) return;
+            const dates = fullSeries.dates;
+            const lastDateStr = dates[dates.length - 1];
+            const startStr = computeStartDate(lastDateStr, 365);
+            let startIndex = 0;
+            if (startStr) {
+                startIndex = dates.findIndex(d => d >= startStr);
+                if (startIndex === -1) startIndex = 0;
+            }
+            const endIndex = dates.length - 1;
+            const startPct = (startIndex / Math.max(1, dates.length - 1)) * 100;
+            const endPct = 100;
+            chart.setOption({
+                dataZoom: [
+                    { start: startPct, end: endPct },
+                    { start: startPct, end: endPct }
+                ]
+            });
+        }
+
+        function computeStartDate(endDateStr, daysBack) {
+            try {
+                const dt = new Date(endDateStr);
+                if (Number.isNaN(dt.getTime())) return null;
+                dt.setDate(dt.getDate() - daysBack);
+                return dt.toISOString().slice(0, 10);
+            } catch {
+                return null;
+            }
+        }
+
+        window.addEventListener('resize', () => {
+            chart.resize();
+        });
+
+        // 初始化加载：默认近5年数据，请求后视图聚焦近1年
+        setDefaultRangeFiveYears();
+        fetchData({
+            start_date: startInput.value,
+            end_date: endInput.value
+        });
+    </script>
+</body>
+</html>

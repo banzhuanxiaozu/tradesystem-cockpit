@@ -1,0 +1,132 @@
+{
+  "name": "U192月度-宏观Regime门控-粘性参数动态-stage(b=0.1,early=0,late=60,mid=0.3,lw=0.0)",
+  "created_at": "2026-01-10 21:22:23",
+  "base_params": "归档_20260106_稳健版/params/u192_monthly_candidate50_valSelect_train2016_2021_val2022_2023_test2024_2025_robustCalmar_trainDD007_trials600_20260108.json",
+  "trades": "归档_20260106_稳健版/trades/交易明细_generated_position_fee1bp_to20260109.xlsx",
+  "processed_dir": "指数策略/processed_data",
+  "market_structure": "总量策略/data/market_structure/daily_market_structure.pkl",
+  "trend_liquidity": "总量策略/data/market_indicators/trend_liquidity_ratio_latest.pkl",
+  "trend_liquidity_kama": "总量策略/data/market_indicators/trend_liquidity_ratio_kama_latest.pkl",
+  "windows": {
+    "train": "2016-01-01..2021-12-31",
+    "val": "2022-01-01..2023-12-31",
+    "test": "2024-01-01..2026-01-09"
+  },
+  "kama_regime": {
+    "low_z": -0.8,
+    "high_z": 0.8,
+    "slope_days": 20,
+    "use_hs300_filter": true
+  },
+  "candidate_pool": {
+    "method": "effectiveness_rank",
+    "w_eff": 0.65,
+    "pool_size": 50,
+    "min_trades": 10,
+    "min_expect": 0.007,
+    "min_tstat": 2.0,
+    "max_stale_days": 10,
+    "min_close_obs": 252,
+    "effectiveness_rank_weights": {
+      "str_mean": 0.4,
+      "str_tstat": 0.3,
+      "str_win": 0.2,
+      "str_n": 0.1
+    }
+  },
+  "mainline_filter": {
+    "enabled": false,
+    "active_regimes": [
+      "spring",
+      "summer"
+    ]
+  },
+  "dynamic_mapping": {
+    "center": 0.5,
+    "buffer_amp": 0,
+    "delta_amp": 0.0,
+    "minhold_amp": 2
+  },
+  "objective": "robust_calmar",
+  "constraints": {
+    "max_dd": 0.15,
+    "max_trades_per_year": 100,
+    "cagr_drop_train": 0.02,
+    "cagr_drop_val": 0.01,
+    "dd_worse_train": 0.05,
+    "dd_worse_val": 0.03
+  },
+  "selection": {
+    "pool_size": 4,
+    "core_slots": 3,
+    "corr_lookback": 120,
+    "corr_threshold": 0.95,
+    "corr_with_core": true,
+    "buffer_base": 6,
+    "score_keep_delta_base": 0.0,
+    "min_hold_base": 2
+  },
+  "weights": {
+    "poshold": 0.008694603892120135,
+    "pos50_share": 0.06561575220729507,
+    "pos20_share": 0.27289202479676317,
+    "pos_flip50": 0.014402221303738201,
+    "mom120": 0.03607688260469875,
+    "mom20": 0.1198371439401976,
+    "liquidity": 0.14221858341667978,
+    "amt_ratio": 0.06105778385343517,
+    "crowding": 0.03745212789611191,
+    "vol60": 0.003294103152381893,
+    "str_mean": 0.0066735578869000604,
+    "str_tstat": 0.12071639424310668,
+    "str_win": 0.05768231495194925,
+    "str_n": 0.05338650585462241
+  },
+  "report_xlsx": "归档_20260106_稳健版/xlsx/sweep_u192_monthly_regimeGate_fee1bp_robustCalmar_effRank_20260109_184635.xlsx",
+  "baseline_rotation": {
+    "train": {
+      "cagr": 0.0947822111533061,
+      "max_drawdown": -0.11144172669344576,
+      "calmar": 0.8505091761009167,
+      "trades": 317,
+      "turnover": 0.8028169014084507,
+      "max_trades_per_year": 66
+    },
+    "val": {
+      "cagr": 0.07872311247102903,
+      "max_drawdown": -0.06875064049136548,
+      "calmar": 1.145052786539727,
+      "trades": 108,
+      "turnover": 0.9130434782608695,
+      "max_trades_per_year": 57
+    },
+    "test": {
+      "cagr": 0.30143216495885916,
+      "max_drawdown": -0.10008260897933907,
+      "calmar": 3.0118336045884497,
+      "trades": 110,
+      "turnover": 1.0416666666666667,
+      "max_trades_per_year": 64
+    }
+  },
+  "mainline_bonus": {
+    "enabled": true,
+    "active_regimes": [
+      "spring",
+      "summer"
+    ],
+    "bonus": 0.1,
+    "method": "stage"
+  },
+  "index_exposure": {
+    "method": "exposure",
+    "cache_dir": "总量策略/data/cache/index_industry_exposure_u192",
+    "max_stale_days": 120
+  },
+  "market_structure_stage": {
+    "early_age_max": 0,
+    "late_age_min": 60,
+    "mid_weight": 0.3,
+    "late_weight": 0.0
+  }
+}

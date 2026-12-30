@@ -1,0 +1,140 @@
+{
+  "name": "U37季度轮动-稳健版(min_trades)",
+  "created_at": "2026-01-06",
+  "universe": [
+    "000685",
+    "000941",
+    "000993",
+    "399006",
+    "399102",
+    "399293",
+    "399296",
+    "399673",
+    "930598",
+    "930601",
+    "930651",
+    "930652",
+    "930708",
+    "930713",
+    "930721",
+    "930726",
+    "930851",
+    "930902",
+    "930986",
+    "930997",
+    "931079",
+    "931087",
+    "931160",
+    "931187",
+    "931380",
+    "931461",
+    "931494",
+    "932000",
+    "980017",
+    "990001",
+    "H30007",
+    "H30182",
+    "H30184",
+    "H30202",
+    "H30257",
+    "H30270",
+    "H30590"
+  ],
+  "pool_size": 4,
+  "frequency": "quarterly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 4,
+    "score_keep_delta": 0.05,
+    "corr_lookback": 250,
+    "corr_threshold": 0.9,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 504,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "weights": {
+      "poshold": 0.008696110314269435,
+      "pos50_share": 0.0107154066221747,
+      "pos20_share": 0.1760695471778478,
+      "pos_flip50": 0.02439436119048014,
+      "mom120": 0.0008389370774616699,
+      "mom20": 0.09220502331251676,
+      "liquidity": 0.07724787604456362,
+      "amt_ratio": 0.1383836372878999,
+      "crowding": 0.03886732549220046,
+      "vol60": 0.08650007302453053,
+      "str_mean": 0.005304200429464928,
+      "str_tstat": 0.06251546658486933,
+      "str_win": 0.2588381784660699,
+      "str_n": 0.01942385697565082
+    }
+  },
+  "metrics": {
+    "train": {
+      "cagr": 0.1832706397432748,
+      "max_drawdown": -0.125484726456251,
+      "trades": 107,
+      "turnover_per_rebalance": 2.272727272727273
+    },
+    "test": {
+      "cagr": 0.1299090036386916,
+      "max_drawdown": -0.1466438173280669,
+      "trades": 224,
+      "turnover_per_rebalance": 2.066666666666667
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/walk_forward_overfit_U37_posStable_buffer4_delta005_20260106_081047.xlsx",
+    "sheet": "weights",
+    "scenario": "min_trades",
+    "train_window": "2019-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  },
+  "asof_2025_12_31_next_quarter": {
+    "prev_pool": {
+      "rebalance_date": "2025-10-09",
+      "decision_date": "2025-09-30",
+      "core": [
+        "000685",
+        "930598",
+        "931160"
+      ],
+      "satellite": [
+        "399293"
+      ],
+      "selected": [
+        "000685",
+        "930598",
+        "931160",
+        "399293"
+      ]
+    },
+    "asof": "2025-12-31",
+    "core": [
+      "930721",
+      "931079",
+      "990001"
+    ],
+    "satellite": [
+      "932000"
+    ],
+    "selected": [
+      "930721",
+      "931079",
+      "990001",
+      "932000"
+    ]
+  },
+  "notes": [
+    "该参数集对应：季度(period_end)选4，3核+1卫星，buffer=4降低无意义换池，相关性阈值0.90用于去同质。",
+    "新增“POSITION稳定性”特征 + 分差门槛(score_keep_delta=0.05) 用于进一步减少换池/出击噪音。",
+    "weights 来自 walk-forward 训练窗(2019-2021)拟合，测试窗(2022-2025)冻结；用于实盘建议固定该权重，不要每期重训。"
+  ]
+}

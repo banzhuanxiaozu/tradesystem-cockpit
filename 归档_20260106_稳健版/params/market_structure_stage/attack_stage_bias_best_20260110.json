@@ -1,0 +1,43 @@
+{
+  "name": "U192月度轮动-攻势版-市场结构阶段软偏置(best@20260110)",
+  "created_at": "2026-01-10 22:26:03",
+  "base_params": "归档_20260106_稳健版/params/u192_monthly_attack_core1_corr098_fee1bp.json",
+  "trades": "归档_20260106_稳健版/trades/交易明细_generated_position_fee1bp_to20260109.xlsx",
+  "processed_dir": "指数策略/processed_data",
+  "market_structure": "总量策略/data/market_structure/daily_market_structure.pkl",
+  "mainline_bonus": {
+    "enabled": true,
+    "active_regimes": [
+      "spring",
+      "summer",
+      "neutral",
+      "winter",
+      "autumn"
+    ],
+    "bonus": 0.015,
+    "method": "stage"
+  },
+  "index_exposure": {
+    "method": "exposure",
+    "cache_dir": "总量策略/data/cache/index_industry_exposure_u192",
+    "max_stale_days": 120
+  },
+  "market_structure_stage": {
+    "early_age_max": 20,
+    "late_age_min": 60,
+    "mid_weight": 0.6,
+    "late_weight": -0.1
+  },
+  "kama_regime": {
+    "use_hs300_filter": false
+  },
+  "candidate_pool": {
+    "method": "effectiveness_rank",
+    "w_eff": 0.65
+  },
+  "notes": [
+    "stage信号来自 daily_market_structure.pkl 的 industry_top10_liquidity_start_dates（Top10+100亿），并基于与上期对比的新进Top10 + 持续时间(age)构造行业强度。",
+    "指数与行业的对齐使用成分股行业暴露缓存（index_industry_exposure_u192）。",
+    "为支持“晚期主线惩罚”，对齐得分与加分逻辑已允许负值（详见 export_u192_monthly_regime_gate_eval.py）。"
+  ]
+}

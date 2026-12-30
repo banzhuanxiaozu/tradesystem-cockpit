@@ -1,0 +1,122 @@
+﻿import os
+import sys
+import json
+import logging
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from datetime import datetime
+import traceback
+import copy
+import multiprocessing
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from threading import Lock
+from PyQt6.QtWidgets import (
+    QApplication, QMainWindow, QVBoxLayout, QHBoxLayout, QLabel, 
+    QLineEdit, QComboBox, QPushButton, QTextEdit, QGroupBox, QWidget, 
+    QTableWidget, QTableWidgetItem, QMessageBox, QSplitter, QCheckBox,
+    QListWidget, QListWidgetItem, QProgressDialog, QFileDialog, QGridLayout, QDialog, QHeaderView
+)
+from PyQt6.QtCore import Qt, QThread, pyqtSignal, QObject, QMutex, QSize
+from PyQt6.QtGui import QColor
+from matplotlib.backends.backend_qtagg import FigureCanvasQTAgg as FigureCanvas
+from matplotlib.backends.backend_qtagg import NavigationToolbar2QT as NavigationToolbar
+from matplotlib.figure import Figure
+import logging.handlers
+from matplotlib.widgets import Button
+from matplotlib.widgets import TextBox
+
+# 瀵煎叆鍗曟寚鏁板洖娴婾I绫?from backtest_ui import BacktestUI
+
+# 瀵煎叆鍛ㄧ嚎鏁版嵁绠＄悊鍣?from weekly_data_manager import get_weekly_data_manager
+
+"""
+澶氭寚鏁板洖娴嬬郴缁?- 澧炲己鐗?
+鏂板鍔熻兘锛?1. 浜ゆ槗鏄庣粏琛ㄦ牸锛氭樉绀烘瘡涓寚鏁扮殑鍏蜂綋浜ゆ槗璁板綍锛屽寘鎷拱鍏ユ棩鏈熴€佸崠鍑烘棩鏈熴€佹寔浠撳ぉ鏁般€佹敹鐩婄巼銆佹渶澶ф诞鐩堛€佷氦鏄撳洖鎾ゃ€佹渶澶т簭鎹熷箙搴︾瓑淇℃伅
+2. 浜ゆ槗鏄庣粏涓庢敹鐩婃洸绾胯仈鍔細鐐瑰嚮浜ゆ槗鏄庣粏琛ㄦ牸涓殑浠讳竴浜ゆ槗璁板綍锛屼細鍦ㄦ敹鐩婃洸绾垮浘涓婇珮浜樉绀哄搴旂殑浜ゆ槗鍖洪棿锛屽苟鏍囪涔板叆鐐瑰拰鍗栧嚭鐐?3. 浜ゆ槗鏄庣粏瀵煎嚭锛氬彲灏嗕氦鏄撴槑缁嗚〃鏍煎鍑轰负CSV鏂囦欢杩涜杩涗竴姝ュ垎鏋?4. 涓夋爮甯冨眬锛氬乏渚у弬鏁拌缃€佷腑闂存眹鎬荤粨鏋滃拰浜ゆ槗鏄庣粏銆佸彸渚ф敹鐩婃洸绾垮浘琛紝鍚勫尯鍩熸瘮渚嬪彲璋冩暣
+
+浣跨敤鏂规硶锛?1. 杩愯鍥炴祴鍚庯紝姹囨€荤粨鏋滆〃鏍兼樉绀哄悇鎸囨暟鐨勬€讳綋琛ㄧ幇
+2. 浜ゆ槗鏄庣粏琛ㄦ牸鏄剧ず姣忎釜鎸囨暟鐨勫叿浣撲氦鏄撹褰曪紝鏀寔鎸夊悇鍒楁帓搴?3. 鐐瑰嚮浜ゆ槗鏄庣粏琛ㄦ牸涓殑浠讳竴琛岋紝鏀剁泭鏇茬嚎鍥句細楂樹寒鏄剧ず瀵瑰簲浜ゆ槗鍖洪棿
+4. 鐐瑰嚮"瀵煎嚭浜ゆ槗鏄庣粏"鎸夐挳鍙繚瀛樿缁嗕氦鏄撴暟鎹负CSV鏂囦欢
+"""
+
+# 鑷畾涔夎〃鏍奸」锛岀‘淇濇纭帓搴忔暟鍊硷紙鍖呮嫭姝ｈ礋鏁帮級
+class NumericTableItem(QTableWidgetItem):
+    """鑷畾涔夎〃鏍奸」锛屾纭鐞嗘暟鍊兼帓搴?""
+    def __init__(self, value, text=None):
+        super().__init__()
+        if text is not None:
+            # 濡傛灉鎻愪緵浜嗘枃鏈〃绀猴紝鐩存帴浣跨敤瀹?            self.setText(text)
+        else:
+            # 鍚﹀垯鏍规嵁鍊肩被鍨嬬敓鎴愭枃鏈〃绀?            if isinstance(value, (int, float, np.number)):
+                # 妫€鏌ユ槸鍚︿负鏁存暟
+                if isinstance(value, int) or (isinstance(value, float) and value.is_integer()):
+                    self.setText(str(int(value)))
+                else:
+                    # 闈炴暣鏁板€间繚鐣欎袱浣嶅皬鏁?                    self.setText(f"{value:.2f}")
+            else:
+                self.setText(str(value))
+        
+        # 瀛樺偍鍘熷鍊肩敤浜庢帓搴?        if isinstance(value, (int, float, np.number)):
+            self.setData(Qt.ItemDataRole.EditRole, float(value))
+        else:
+            self.setData(Qt.ItemDataRole.EditRole, value)
+    
+    def __lt__(self, other):
+        """閲嶅啓灏忎簬鎿嶄綔绗︼紝纭繚鎸夌収瀹為檯鍊兼瘮杈?""
+        if isinstance(other, QTableWidgetItem):
+            my_value = self.data(Qt.ItemDataRole.EditRole)
+            other_value = other.data(Qt.ItemDataRole.EditRole)
+            
+            # 濡傛灉涓よ€呴兘鏄暟鍊肩被鍨嬶紝鎸夌収鏁板€煎ぇ灏忔瘮杈?            if isinstance(my_value, (int, float)) and isinstance(other_value, (int, float)):
+                return float(my_value) < float(other_value)
+            
+            # 濡傛灉鏄瓧绗︿覆浣嗗彲鑳藉寘鍚暟瀛楋紝灏濊瘯杞崲涓烘暟鍊兼瘮杈?            if isinstance(my_value, str) and isinstance(other_value, str):
+                # 灏濊瘯鎻愬彇鏁板瓧閮ㄥ垎
+                try:
+                    # 娓呯悊瀛楃涓诧紝鍙繚鐣欐暟瀛椼€佸皬鏁扮偣鍜岃礋鍙?                    my_numeric_str = ''.join(c for c in my_value if c.isdigit() or c in '.-')
+                    other_numeric_str = ''.join(c for c in other_value if c.isdigit() or c in '.-')
+                    
+                    if my_numeric_str and other_numeric_str:
+                        return float(my_numeric_str) < float(other_numeric_str)
+                except (ValueError, TypeError):
+                    # 濡傛灉鏃犳硶杞崲锛屽垯浣跨敤瀛楃涓叉瘮杈?                    pass
+            
+            # 瀵逛簬鍏朵粬绫诲瀷锛屼娇鐢ㄥ瓧绗︿覆姣旇緝
+            if my_value is None:
+                my_value = ""
+            if other_value is None:
+                other_value = ""
+                
+            return str(my_value) < str(other_value)
+        return super().__lt__(other)
+
+# 瀵煎叆鏌ヨUI
+try:
+    from indices_query.indices_indicator_query import IndexIndicatorsQueryUI
+except ImportError:
+    # 灏濊瘯浠巌ndices_query鐩綍瀵煎叆
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    sys.path.insert(0, os.path.join(current_dir, "indices_query"))
+    try:
+        from indices_query.indices_indicator_query import IndexIndicatorsQueryUI
+    except ImportError:
+        # 鏈€鍚庡皾璇曠洿鎺ュ鍏?        try:
+            from indices_indicator_query import IndexIndicatorsQueryUI
+        except ImportError:
+            print("鏃犳硶瀵煎叆IndexIndicatorsQueryUI绫伙紝璇风‘淇漣ndices_indicator_query.py鏂囦欢瀛樺湪")
+
+# 閰嶇疆鏃ュ織
+logger = logging.getLogger("multi_backtest")
+# 閬垮厤閲嶅娣诲姞澶勭悊鍣紝瀵艰嚧鏃ュ織閲嶅
+if not logger.handlers:
+    handler = logging.StreamHandler(sys.stdout)
+    formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+    handler.setFormatter(formatter)
+    logger.addHandler(handler)
+    logger.setLevel(logging.WARNING)
+
+    file_handler = logging.handlers.RotatingFileHandler(
+        "backtest_log.txt", maxBytes=10485760, encoding="utf-8"
+    )
+    file_handler.setFormatter(formatter)

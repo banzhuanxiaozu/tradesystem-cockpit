@@ -1,0 +1,71 @@
+{
+  "name": "U192-monthly-period_end-valSelect(robust_calmar)",
+  "created_at": "2026-01-08 22:46:46",
+  "universe_source": {
+    "type": "trades_xlsx_all_codes",
+    "file": "交易明细_20260103_211114_clean_ohlc.xlsx"
+  },
+  "pool_size": 4,
+  "frequency": "monthly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "min_hold_rebalances": 2,
+    "corr_lookback": 120,
+    "corr_threshold": 0.95,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 1095,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "candidate_pool": {
+      "enabled": true,
+      "pool_size": 50,
+      "method": "effectiveness_rank",
+      "min_trades": 10,
+      "max_stale_days": 10,
+      "min_close_obs": 252,
+      "min_expect": 0.007,
+      "min_tstat": 2.0,
+      "w_eff": 0.65,
+      "effectiveness_rank_weights": {
+        "str_mean": 0.4,
+        "str_tstat": 0.3,
+        "str_win": 0.2,
+        "str_n": 0.1
+      }
+    },
+    "weights": {
+      "poshold": 0.017791450809662653,
+      "pos50_share": 0.09692520530286479,
+      "pos20_share": 0.32258552731497375,
+      "pos_flip50": 0.04667142185317868,
+      "mom120": 0.008834266939380326,
+      "mom20": 0.10798064386047011,
+      "liquidity": 0.007502915665255665,
+      "amt_ratio": 0.018825907811563812,
+      "crowding": 0.04495845290358597,
+      "vol60": 0.03880307859827334,
+      "str_mean": 0.06788058461016674,
+      "str_tstat": 0.015278954152957522,
+      "str_win": 0.1416342137194228,
+      "str_n": 0.06432737645824374
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/wf_valSelect_train2016_2021_val2022_2023_test2024_2025_robustCalmar_trials600_20260108.xlsx",
+    "sheet": "weights"
+  },
+  "windows": {
+    "train": "2016-01-01..2021-12-31",
+    "val": "2022-01-01..2023-12-31",
+    "test": "2024-01-01..2025-12-31"
+  }
+}

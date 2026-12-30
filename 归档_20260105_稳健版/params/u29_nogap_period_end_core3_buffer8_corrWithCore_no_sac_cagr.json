@@ -1,0 +1,115 @@
+{
+  "name": "U29无断点-季度轮动-动态核心3卫星1-buffer8-corrWithCore(no_sac_cagr)",
+  "created_at": "2026-01-05",
+  "universe": [
+    "990001",
+    "980017",
+    "H30182",
+    "931494",
+    "H30184",
+    "930651",
+    "H30007",
+    "931079",
+    "931160",
+    "H30257",
+    "931087",
+    "399293",
+    "H30270",
+    "H30202",
+    "930713",
+    "931187",
+    "399673",
+    "931461",
+    "399102",
+    "930721",
+    "399296",
+    "931380",
+    "H30590",
+    "930902",
+    "399006",
+    "000993",
+    "930652",
+    "932000",
+    "000941"
+  ],
+  "pool_size": 4,
+  "frequency": "quarterly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 8,
+    "corr_lookback": 250,
+    "corr_threshold": 0.9,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 504,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "weights": {
+      "poshold": 0.1235530403530833,
+      "mom120": 0.08944989712699895,
+      "mom20": 0.151433254507102,
+      "liquidity": 0.01065915457286296,
+      "amt_ratio": 0.004445631730197777,
+      "crowding": 0.04294929739065358,
+      "vol60": 0.07700463439141142,
+      "str_mean": 0.001335605591421753,
+      "str_tstat": 0.03046459184901264,
+      "str_win": 0.02699425907670736,
+      "str_n": 0.4417106334105483
+    }
+  },
+  "benchmark_fixed4": [
+    "980017",
+    "H30182",
+    "931079",
+    "000941"
+  ],
+  "weights_source": {
+    "file": "归档_20260105_稳健版/xlsx/walk_forward_check_U29_nogap_period_end_core3_buffer8_corrWithCore.xlsx",
+    "sheet": "weights",
+    "scenario": "no_sac_cagr",
+    "train_window": "2019-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  },
+  "asof_2025_12_31_next_quarter": {
+    "asof": "2025-12-31",
+    "prev_pool": {
+      "rebalance_date": "2025-10-09",
+      "decision_date": "2025-09-30",
+      "core": [
+        "399293",
+        "931160",
+        "990001"
+      ],
+      "satellite": [
+        "000941"
+      ],
+      "selected": [
+        "399293",
+        "931160",
+        "990001",
+        "000941"
+      ]
+    },
+    "core": [
+      "399293",
+      "931160",
+      "930713"
+    ],
+    "satellite": [
+      "930721"
+    ],
+    "selected": [
+      "399293",
+      "931160",
+      "930713",
+      "930721"
+    ]
+  }
+}

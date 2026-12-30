@@ -1,0 +1,2579 @@
+{
+  "total": 321,
+  "processed": 321,
+  "success": 321,
+  "fail": 0,
+  "skipped": 0,
+  "process_time_seconds": 21.587528944015503,
+  "completion_time": "2025-12-22 18:22:01",
+  "results": [
+    {
+      "index_code": "000699",
+      "index_name": "上证科创板200指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000699(上证科创板200指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "950161",
+      "index_name": "上证科创板创新药指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 950161(上证科创板创新药指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "950180",
+      "index_name": "上证科创板人工智能指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 950180(上证科创板人工智能指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "950125",
+      "index_name": "上证科创板半导体材料设备主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 950125(上证科创板半导体材料设备主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000681",
+      "index_name": "上证科创板综合价格指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000681(上证科创板综合价格指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000680",
+      "index_name": "上证科创板综合指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000680(上证科创板综合指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000698",
+      "index_name": "上证科创板100指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000698(上证科创板100指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000688",
+      "index_name": "上证科创板50成份指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000688(上证科创板50成份指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000690",
+      "index_name": "上证科创板成长指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000690(上证科创板成长指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000689",
+      "index_name": "上证科创板新材料指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000689(上证科创板新材料指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000692",
+      "index_name": "上证科创板新能源指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000692(上证科创板新能源指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "950162",
+      "index_name": "上证科创板芯片设计主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 950162(上证科创板芯片设计主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000685",
+      "index_name": "上证科创板芯片指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000685(上证科创板芯片指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801203",
+      "index_name": "一般零售",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801203(一般零售), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801103",
+      "index_name": "IT服务Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801103(IT服务Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000036",
+      "index_name": "上证主要消费行业指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000036(上证主要消费行业指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801724",
+      "index_name": "专业工程",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801724(专业工程), 计算了 108 个指标"
+    },
+    {
+      "index_code": "990001",
+      "index_name": "中华交易服务半导体芯片行业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 990001(中华交易服务半导体芯片行业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801204",
+      "index_name": "专业连锁Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801204(专业连锁Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000151",
+      "index_name": "上证国有企业红利指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000151(上证国有企业红利指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000010",
+      "index_name": "上证180指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000010(上证180指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801074",
+      "index_name": "专用设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801074(专用设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000018",
+      "index_name": "上证180金融股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000018(上证180金融股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000016",
+      "index_name": "上证50指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000016(上证50指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000069",
+      "index_name": "上证消费80指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000069(上证消费80指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000068",
+      "index_name": "上证自然资源指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000068(上证自然资源指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801218",
+      "index_name": "专业服务",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801218(专业服务), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801981",
+      "index_name": "个护用品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801981(个护用品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000015",
+      "index_name": "上证红利指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000015(上证红利指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932368",
+      "index_name": "中证800自由现金流指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932368(中证800自由现金流指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931079",
+      "index_name": "中证5G通信主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931079(中证5G通信主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930939",
+      "index_name": "中证500质量成长指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930939(中证500质量成长指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932422",
+      "index_name": "中证A500红利低波动指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932422(中证A500红利低波动指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801155",
+      "index_name": "中药Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801155(中药Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399374",
+      "index_name": "中盘成长",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399374(中盘成长), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399375",
+      "index_name": "中盘价值",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399375(中盘价值), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932000",
+      "index_name": "中证2000指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932000(中证2000指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000001",
+      "index_name": "上证综合指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000001(上证综合指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931755",
+      "index_name": "中证上海环交所碳中和指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931755(中证上海环交所碳中和指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000852",
+      "index_name": "中证1000指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000852(中证1000指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000905",
+      "index_name": "中证500指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000905(中证500指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30257",
+      "index_name": "中证500信息技术指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30257(中证500信息技术指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930050",
+      "index_name": "中证A50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930050(中证A50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399965",
+      "index_name": "中证800地产指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399965(中证800地产指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000906",
+      "index_name": "中证800指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000906(中证800指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931247",
+      "index_name": "中证信息技术应用创新产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931247(中证信息技术应用创新产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30015",
+      "index_name": "中证800汽车与零部件指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30015(中证800汽车与零部件指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "950096",
+      "index_name": "中证上海国企指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 950096(中证上海国企指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930851",
+      "index_name": "中证云计算与大数据主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930851(中证云计算与大数据主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399966",
+      "index_name": "中证800证券保险指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399966(中证800证券保险指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30022",
+      "index_name": "中证800银行指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30022(中证800银行指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000903",
+      "index_name": "中证A100指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000903(中证A100指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931798",
+      "index_name": "中证光伏龙头30指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931798(中证光伏龙头30指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931071",
+      "index_name": "中证人工智能产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931071(中证人工智能产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931151",
+      "index_name": "中证光伏产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931151(中证光伏产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932315",
+      "index_name": "中证全指红利质量指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932315(中证全指红利质量指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932365",
+      "index_name": "中证全指自由现金流指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932365(中证全指自由现金流指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000825",
+      "index_name": "中证中央企业红利指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000825(中证中央企业红利指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930641",
+      "index_name": "中证中药指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930641(中证中药指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000510",
+      "index_name": "中证A500指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000510(中证A500指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931775",
+      "index_name": "中证全指房地产指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931775(中证全指房地产指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000932",
+      "index_name": "中证主要消费指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000932(中证主要消费指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931009",
+      "index_name": "中证全指建筑材料指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931009(中证全指建筑材料指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930713",
+      "index_name": "中证人工智能主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930713(中证人工智能主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931160",
+      "index_name": "中证全指通信设备指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931160(中证全指通信设备指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000977",
+      "index_name": "中证内地低碳经济主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000977(中证内地低碳经济主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30184",
+      "index_name": "中证全指半导体产品与设备指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30184(中证全指半导体产品与设备指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931066",
+      "index_name": "中证军工龙头指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931066(中证军工龙头指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000991",
+      "index_name": "中证全指医药卫生指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000991(中证全指医药卫生指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30217",
+      "index_name": "中证全指医疗器械指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30217(中证全指医疗器械指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000993",
+      "index_name": "中证全指信息技术指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000993(中证全指信息技术指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399975",
+      "index_name": "中证全指证券公司指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399975(中证全指证券公司指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930697",
+      "index_name": "中证全指家用电器指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930697(中证全指家用电器指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30199",
+      "index_name": "中证全指电力公用事业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30199(中证全指电力公用事业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931743",
+      "index_name": "中证半导体材料设备主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931743(中证半导体材料设备主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931865",
+      "index_name": "中证半导体产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931865(中证半导体产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931152",
+      "index_name": "中证创新药产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931152(中证创新药产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000941",
+      "index_name": "中证内地新能源主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000941(中证内地新能源主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30202",
+      "index_name": "中证全指软件指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30202(中证全指软件指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931594",
+      "index_name": "中证卫星产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931594(中证卫星产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30182",
+      "index_name": "中证全指计算机指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30182(中证全指计算机指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930901",
+      "index_name": "中证动漫游戏指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930901(中证动漫游戏指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931140",
+      "index_name": "中证医药50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931140(中证医药50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931484",
+      "index_name": "中证医药及医疗器械创新指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931484(中证医药及医疗器械创新指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000948",
+      "index_name": "中证内地地产主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000948(中证内地地产主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399967",
+      "index_name": "中证军工指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399967(中证军工指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932038",
+      "index_name": "中证国新央企科技引领指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932038(中证国新央企科技引领指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000992",
+      "index_name": "中证全指金融地产指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000992(中证全指金融地产指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932039",
+      "index_name": "中证国新央企股东回报指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932039(中证国新央企股东回报指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000859",
+      "index_name": "中证国企一带一路指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000859(中证国企一带一路指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931052",
+      "index_name": "中证国信价值指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931052(中证国信价值指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000861",
+      "index_name": "中证央企创新驱动指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000861(中证央企创新驱动指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000860",
+      "index_name": "中证央企结构调整指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000860(中证央企结构调整指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931695",
+      "index_name": "中证成渝地区双城经济圈成份指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931695(中证成渝地区双城经济圈成份指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931582",
+      "index_name": "中证数字经济主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931582(中证数字经济主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000949",
+      "index_name": "中证农业主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000949(中证农业主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399973",
+      "index_name": "中证国防指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399973(中证国防指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399995",
+      "index_name": "中证基建工程指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399995(中证基建工程指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930902",
+      "index_name": "中证大数据产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930902(中证大数据产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000933",
+      "index_name": "中证医药卫生指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000933(中证医药卫生指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931238",
+      "index_name": "中证沪深港黄金产业股票指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931238(中证沪深港黄金产业股票指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931866",
+      "index_name": "中证机床指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931866(中证机床指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399989",
+      "index_name": "中证医疗指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399989(中证医疗指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399808",
+      "index_name": "中证新能源指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399808(中证新能源指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931395",
+      "index_name": "中证沪港深300指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931395(中证沪港深300指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930997",
+      "index_name": "中证新能源汽车产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930997(中证新能源汽车产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930608",
+      "index_name": "中证基建指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930608(中证基建指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H11059",
+      "index_name": "中证工业有色金属主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H11059(中证工业有色金属主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930708",
+      "index_name": "中证有色金属指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930708(中证有色金属指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931470",
+      "index_name": "中证沪港深云计算产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931470(中证沪港深云计算产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931487",
+      "index_name": "中证沪港深人工智能50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931487(中证沪港深人工智能50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930625",
+      "index_name": "中证沪港深互联网指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930625(中证沪港深互联网指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931494",
+      "index_name": "中证消费电子主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931494(中证消费电子主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931409",
+      "index_name": "中证沪港深创新药产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931409(中证沪港深创新药产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930721",
+      "index_name": "中证智能汽车主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930721(中证智能汽车主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399976",
+      "index_name": "中证新能源汽车指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399976(中证新能源汽车指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30590",
+      "index_name": "中证机器人指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30590(中证机器人指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931992",
+      "index_name": "中证疫苗与生物技术指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931992(中证疫苗与生物技术指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931719",
+      "index_name": "中证电池主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931719(中证电池主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931139",
+      "index_name": "中证消费50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931139(中证消费50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931461",
+      "index_name": "中证电子50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931461(中证电子50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000827",
+      "index_name": "中证环保产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000827(中证环保产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930633",
+      "index_name": "中证旅游主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930633(中证旅游主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399998",
+      "index_name": "中证煤炭指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399998(中证煤炭指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931643",
+      "index_name": "中证科创创业50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931643(中证科创创业50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930726",
+      "index_name": "中证生物医药指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930726(中证生物医药指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930707",
+      "index_name": "中证畜牧养殖指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930707(中证畜牧养殖指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931380",
+      "index_name": "中证科技50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931380(中证科技50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30455",
+      "index_name": "中证沪港深500指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30455(中证沪港深500指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930743",
+      "index_name": "中证生物科技主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930743(中证生物科技主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931187",
+      "index_name": "中证科技100指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931187(中证科技100指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931186",
+      "index_name": "中证科技50策略指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931186(中证科技50策略指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931087",
+      "index_name": "中证科技龙头指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931087(中证科技龙头指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931468",
+      "index_name": "中证红利质量指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931468(中证红利质量指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930632",
+      "index_name": "中证稀有金属主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930632(中证稀有金属主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930598",
+      "index_name": "中证稀土产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930598(中证稀土产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931243",
+      "index_name": "中证诚通央企ESG指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931243(中证诚通央企ESG指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931412",
+      "index_name": "中证证券公司30指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931412(中证证券公司30指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931132",
+      "index_name": "中证诚通央企红利指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931132(中证诚通央企红利指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000819",
+      "index_name": "中证申万有色金属指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000819(中证申万有色金属指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931855",
+      "index_name": "中证通用航空主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931855(中证通用航空主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931271",
+      "index_name": "中证通信设备主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931271(中证通信设备主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930652",
+      "index_name": "中证电子指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930652(中证电子指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931039",
+      "index_name": "中证银行AH价格优选指数(人民币)收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931039(中证银行AH价格优选指数(人民币)收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930955",
+      "index_name": "中证红利低波动100指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930955(中证红利低波动100指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30269",
+      "index_name": "中证红利低波动指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30269(中证红利低波动指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30270",
+      "index_name": "中证红利价值指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30270(中证红利价值指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930986",
+      "index_name": "中证金融科技主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930986(中证金融科技主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000922",
+      "index_name": "中证红利指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000922(中证红利指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000813",
+      "index_name": "中证细分化工产业主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000813(中证细分化工产业主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000814",
+      "index_name": "中证细分医药产业主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000814(中证细分医药产业主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931554",
+      "index_name": "中证长江保护主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931554(中证长江保护主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930601",
+      "index_name": "中证软件服务指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930601(中证软件服务指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "931521",
+      "index_name": "中证高端装备细分50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 931521(中证高端装备细分50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000815",
+      "index_name": "中证细分食品饮料产业主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000815(中证细分食品饮料产业主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30007",
+      "index_name": "中证芯片产业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30007(中证芯片产业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000811",
+      "index_name": "中证细分有色金属产业主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000811(中证细分有色金属产业主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930651",
+      "index_name": "中证计算机主题指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930651(中证计算机主题指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930606",
+      "index_name": "中证钢铁指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930606(中证钢铁指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399987",
+      "index_name": "中证酒指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399987(中证酒指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399986",
+      "index_name": "中证银行指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399986(中证银行指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801095",
+      "index_name": "乘用车",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801095(乘用车), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801206",
+      "index_name": "互联网电商",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801206(互联网电商), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801083",
+      "index_name": "元件",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801083(元件), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801084",
+      "index_name": "光学光电子",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801084(光学光电子), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801785",
+      "index_name": "农商行Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801785(农商行Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801733",
+      "index_name": "其他电源设备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801733(其他电源设备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801082",
+      "index_name": "其他电子Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801082(其他电子Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801194",
+      "index_name": "保险Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801194(保险Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801128",
+      "index_name": "休闲食品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801128(休闲食品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399019",
+      "index_name": "创业板中盘200指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399019(创业板中盘200指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801017",
+      "index_name": "养殖业",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801017(养殖业), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930653",
+      "index_name": "中证食品饮料指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930653(中证食品饮料指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801012",
+      "index_name": "农产品加工",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801012(农产品加工), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801745",
+      "index_name": "军工电子Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801745(军工电子Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801735",
+      "index_name": "光伏设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801735(光伏设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801038",
+      "index_name": "农化制品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801038(农化制品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399295",
+      "index_name": "创业板低波价值指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399295(创业板低波价值指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399293",
+      "index_name": "创业板大盘指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399293(创业板大盘指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399296",
+      "index_name": "创业板动量成长指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399296(创业板动量成长指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801043",
+      "index_name": "冶钢原料",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801043(冶钢原料), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801769",
+      "index_name": "出版",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801769(出版), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399006",
+      "index_name": "创业板指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399006(创业板指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801141",
+      "index_name": "包装印刷",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801141(包装印刷), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399673",
+      "index_name": "创业板50指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399673(创业板50指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801018",
+      "index_name": "动物保健Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801018(动物保健Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801034",
+      "index_name": "化学制品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801034(化学制品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399102",
+      "index_name": "创业板综合指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399102(创业板综合指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801033",
+      "index_name": "化学原料",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801033(化学原料), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801032",
+      "index_name": "化学纤维",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801032(化学纤维), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801151",
+      "index_name": "化学制药",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801151(化学制药), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801982",
+      "index_name": "化妆品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801982(化妆品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801081",
+      "index_name": "半导体",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801081(半导体), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801156",
+      "index_name": "医疗服务",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801156(医疗服务), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801153",
+      "index_name": "医疗器械",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801153(医疗器械), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801154",
+      "index_name": "医药商业",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801154(医药商业), 计算了 108 个指标"
+    },
+    {
+      "index_code": "980017",
+      "index_name": "国证半导体芯片指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 980017(国证半导体芯片指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399971",
+      "index_name": "同期中证传媒指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399971(同期中证传媒指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399437",
+      "index_name": "国证证券龙头指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399437(国证证券龙头指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801114",
+      "index_name": "厨卫电器",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801114(厨卫电器), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399396",
+      "index_name": "国证食品饮料行业指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399396(国证食品饮料行业指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801743",
+      "index_name": "地面兵装Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801743(地面兵装Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801782",
+      "index_name": "国有大型银行Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801782(国有大型银行Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399303",
+      "index_name": "国证2000指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399303(国证2000指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801723",
+      "index_name": "基础建设",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801723(基础建设), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801096",
+      "index_name": "商用车",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801096(商用车), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801036",
+      "index_name": "塑料",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801036(塑料), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801191",
+      "index_name": "多元金融",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801191(多元金融), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399441",
+      "index_name": "国证生物医药指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399441(国证生物医药指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399317",
+      "index_name": "国证A指",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399317(国证A指), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801784",
+      "index_name": "城商行Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801784(城商行Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399373",
+      "index_name": "大盘价值",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399373(大盘价值), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801142",
+      "index_name": "家居用品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801142(家居用品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399372",
+      "index_name": "大盘成长",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399372(大盘成长), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801055",
+      "index_name": "工业金属",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801055(工业金属), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801054",
+      "index_name": "小金属",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801054(小金属), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801116",
+      "index_name": "家电零部件Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801116(家电零部件Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399377",
+      "index_name": "小盘价值",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399377(小盘价值), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399376",
+      "index_name": "小盘成长",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399376(小盘成长), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801181",
+      "index_name": "房地产开发",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801181(房地产开发), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801113",
+      "index_name": "小家电",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801113(小家电), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801765",
+      "index_name": "广告营销",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801765(广告营销), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801721",
+      "index_name": "房屋建设Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801721(房屋建设Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801726",
+      "index_name": "工程咨询服务Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801726(工程咨询服务Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801077",
+      "index_name": "工程机械",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801077(工程机械), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801881",
+      "index_name": "摩托车及其他",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801881(摩托车及其他), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801766",
+      "index_name": "影视院线",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801766(影视院线), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801183",
+      "index_name": "房地产服务",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801183(房地产服务), 计算了 108 个指标"
+    },
+    {
+      "index_code": "932366",
+      "index_name": "沪深300自由现金流指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 932366(沪深300自由现金流指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801994",
+      "index_name": "教育",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801994(教育), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000918",
+      "index_name": "沪深300成长指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000918(沪深300成长指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801767",
+      "index_name": "数字媒体",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801767(数字媒体), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801044",
+      "index_name": "普钢",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801044(普钢), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801145",
+      "index_name": "文娱用品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801145(文娱用品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801037",
+      "index_name": "橡胶",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801037(橡胶), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801993",
+      "index_name": "旅游及景区",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801993(旅游及景区), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801132",
+      "index_name": "服装家纺",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801132(服装家纺), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801711",
+      "index_name": "水泥",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801711(水泥), 计算了 108 个指标"
+    },
+    {
+      "index_code": "930740",
+      "index_name": "沪深300红利低波动指数收益率",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 930740(沪深300红利低波动指数收益率), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801093",
+      "index_name": "汽车零部件",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801093(汽车零部件), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801092",
+      "index_name": "汽车服务",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801092(汽车服务), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000913",
+      "index_name": "沪深300医药卫生指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000913(沪深300医药卫生指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "000300",
+      "index_name": "沪深300指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 000300(沪深300指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801085",
+      "index_name": "消费电子",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801085(消费电子), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399610",
+      "index_name": "深证TMT50指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399610(深证TMT50指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801962",
+      "index_name": "油服工程",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801962(油服工程), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801015",
+      "index_name": "渔业",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801015(渔业), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399330",
+      "index_name": "深证100价格指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399330(深证100价格指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801952",
+      "index_name": "焦炭Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801952(焦炭Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801951",
+      "index_name": "煤炭开采",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801951(煤炭开采), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801764",
+      "index_name": "游戏Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801764(游戏Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801963",
+      "index_name": "炼化及贸易",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801963(炼化及贸易), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801163",
+      "index_name": "燃气Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801163(燃气Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399324",
+      "index_name": "深证红利价格指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399324(深证红利价格指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "H30035",
+      "index_name": "沪深300非银行金融指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 H30035(沪深300非银行金融指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801115",
+      "index_name": "照明设备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801115(照明设备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801178",
+      "index_name": "物流",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801178(物流), 计算了 108 个指标"
+    },
+    {
+      "index_code": "399001",
+      "index_name": "深证成份指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 399001(深证成份指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801712",
+      "index_name": "玻璃玻纤",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801712(玻璃玻纤), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801152",
+      "index_name": "生物制品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801152(生物制品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801971",
+      "index_name": "环境治理",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801971(环境治理), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801045",
+      "index_name": "特钢Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801045(特钢Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801842",
+      "index_name": "申万中价股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801842(申万中价股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801822",
+      "index_name": "申万中市盈率指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801822(申万中市盈率指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801851",
+      "index_name": "申万亏损股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801851(申万亏损股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801972",
+      "index_name": "环保设备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801972(环保设备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801843",
+      "index_name": "申万低价股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801843(申万低价股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801811",
+      "index_name": "申万大盘指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801811(申万大盘指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801832",
+      "index_name": "申万中市净率指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801832(申万中市净率指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801833",
+      "index_name": "申万低市净率指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801833(申万低市净率指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801813",
+      "index_name": "申万小盘指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801813(申万小盘指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801823",
+      "index_name": "申万低市盈率指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801823(申万低市盈率指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801812",
+      "index_name": "申万中盘指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801812(申万中盘指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801852",
+      "index_name": "申万微利股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801852(申万微利股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801853",
+      "index_name": "申万绩优股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801853(申万绩优股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801841",
+      "index_name": "申万高价股指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801841(申万高价股指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801821",
+      "index_name": "申万高市盈率指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801821(申万高市盈率指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801831",
+      "index_name": "申万高市净率指数",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801831(申万高市净率指数), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801161",
+      "index_name": "电力",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801161(电力), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801731",
+      "index_name": "电机Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801731(电机Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801111",
+      "index_name": "白色家电",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801111(白色家电), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801131",
+      "index_name": "纺织制造",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801131(纺织制造), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801737",
+      "index_name": "电池",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801737(电池), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801738",
+      "index_name": "电网设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801738(电网设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801016",
+      "index_name": "种植业",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801016(种植业), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801086",
+      "index_name": "电子化学品Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801086(电子化学品Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801125",
+      "index_name": "白酒Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801125(白酒Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801995",
+      "index_name": "电视广播Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801995(电视广播Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801231",
+      "index_name": "综合Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801231(综合Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801783",
+      "index_name": "股份制银行Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801783(股份制银行Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801744",
+      "index_name": "航海装备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801744(航海装备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801741",
+      "index_name": "航天装备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801741(航天装备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801078",
+      "index_name": "自动化设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801078(自动化设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801056",
+      "index_name": "能源金属",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801056(能源金属), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801742",
+      "index_name": "航空装备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801742(航空装备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801992",
+      "index_name": "航运港口",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801992(航运港口), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801722",
+      "index_name": "装修装饰Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801722(装修装饰Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801076",
+      "index_name": "轨交设备Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801076(轨交设备Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801991",
+      "index_name": "航空机场",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801991(航空机场), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801053",
+      "index_name": "贵金属",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801053(贵金属), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801713",
+      "index_name": "装修建材",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801713(装修建材), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801101",
+      "index_name": "计算机设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801101(计算机设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801193",
+      "index_name": "证券Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801193(证券Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801202",
+      "index_name": "贸易Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801202(贸易Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801129",
+      "index_name": "调味发酵品Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801129(调味发酵品Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801223",
+      "index_name": "通信服务",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801223(通信服务), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801102",
+      "index_name": "通信设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801102(通信设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801104",
+      "index_name": "软件开发",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801104(软件开发), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801072",
+      "index_name": "通用设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801072(通用设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801143",
+      "index_name": "造纸",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801143(造纸), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801039",
+      "index_name": "非金属材料Ⅱ",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801039(非金属材料Ⅱ), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801051",
+      "index_name": "金属新材料",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801051(金属新材料), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801014",
+      "index_name": "饲料",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801014(饲料), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801126",
+      "index_name": "非白酒",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801126(非白酒), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801124",
+      "index_name": "食品加工",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801124(食品加工), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801219",
+      "index_name": "酒店餐饮",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801219(酒店餐饮), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801736",
+      "index_name": "风电设备",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801736(风电设备), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801179",
+      "index_name": "铁路公路",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801179(铁路公路), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801133",
+      "index_name": "饰品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801133(饰品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801127",
+      "index_name": "饮料乳品",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801127(饮料乳品), 计算了 108 个指标"
+    },
+    {
+      "index_code": "801112",
+      "index_name": "黑色家电",
+      "success": true,
+      "skipped": false,
+      "indicators_count": 108,
+      "message": "成功处理 801112(黑色家电), 计算了 108 个指标"
+    }
+  ]
+}

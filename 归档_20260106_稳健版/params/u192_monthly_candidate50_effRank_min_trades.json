@@ -1,0 +1,70 @@
+{
+  "name": "U192月度轮动-候选池Top50(effectiveness_rank)-min_trades权重",
+  "created_at": "2026-01-08",
+  "universe_source": {
+    "type": "trades_xlsx_all_codes",
+    "file": "交易明细_20260103_211114.xlsx",
+    "note": "从交易明细提取的全部指数代码（约192个），每期再用候选池弱过滤做新陈代谢"
+  },
+  "pool_size": 4,
+  "frequency": "monthly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 6,
+    "score_keep_delta": 0.05,
+    "corr_lookback": 120,
+    "corr_threshold": 0.9,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 1095,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "min_hold_rebalances": 2,
+    "candidate_pool": {
+      "enabled": true,
+      "pool_size": 50,
+      "method": "effectiveness_rank",
+      "min_trades": 10,
+      "max_stale_days": 10,
+      "min_close_obs": 252,
+      "effectiveness_rank_weights": {
+        "str_mean": 0.4,
+        "str_tstat": 0.3,
+        "str_win": 0.2,
+        "str_n": 0.1
+      }
+    },
+    "weights": {
+      "poshold": 0.04089082886853044,
+      "pos50_share": 0.005210888899420706,
+      "pos20_share": 0.1384999735238565,
+      "pos_flip50": 0.01632033754089799,
+      "mom120": 0.04504152480208776,
+      "mom20": 0.1440261398722815,
+      "liquidity": 0.0889575675751856,
+      "amt_ratio": 0.05939192686389204,
+      "crowding": 0.1914085335657516,
+      "vol60": 0.007448125914653912,
+      "str_mean": 0.03484612848892595,
+      "str_tstat": 0.0396744258236564,
+      "str_win": 0.01743705933275369,
+      "str_n": 0.1708465389281059
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/walk_forward_overfit_u192_candidate50_effRank_str1095_trials600_20260108.xlsx",
+    "sheet": "weights",
+    "scenario": "min_trades",
+    "train_window": "2019-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  },
+  "notes": [
+    "该params仅用于保存‘训练出的权重’与‘候选池弱过滤’配置；实际回测/导出需在命令行显式开启 candidate_pool（walk_forward_fixed_weights_eval.py 当前按CLI为准）。"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "metrics": {
+    "total_return": 1.1412369125465465,
+    "cagr": 0.2067155949619348,
+    "max_drawdown": -0.10854725767538642,
+    "calmar": 1.904383393822104,
+    "ulcer_index": 0.045890980003175895,
+    "max_tuw_days": 207.0,
+    "avg_tuw_days": 34.333333333333336,
+    "recovery_days_from_trough": NaN,
+    "tuw_days_peak_to_recover": NaN
+  },
+  "metrics_live": {
+    "total_return": 1.1414510576523118,
+    "cagr": 0.20674537741797838,
+    "max_drawdown": -0.10854725767538642,
+    "calmar": 1.9046577670000302,
+    "ulcer_index": 0.04589092104253356,
+    "max_tuw_days": 207.0,
+    "avg_tuw_days": 34.333333333333336,
+    "recovery_days_from_trough": NaN,
+    "tuw_days_peak_to_recover": NaN
+  },
+  "executed_trades": 258,
+  "turnover_per_rebalance_avg": 0.9791666666666666,
+  "portfolio": {
+    "monthly_eqw_rebalance": true,
+    "single_side_fee": 0.0001,
+    "cash_annual_rate": 0.015,
+    "rebalance_stats": {
+      "signal_opens": 258.0,
+      "signal_closes": 258.0,
+      "rebalance_events": 49.0,
+      "rebalance_buys": 44.0,
+      "rebalance_sells": 51.0,
+      "rebalance_sell_notional": 0.5910261847289358,
+      "rebalance_buy_cash": 0.4873050420005746
+    },
+    "rebalance_stats_live": {
+      "signal_opens": 258.0,
+      "signal_closes": 254.0,
+      "rebalance_events": 49.0,
+      "rebalance_buys": 44.0,
+      "rebalance_sells": 51.0,
+      "rebalance_sell_notional": 0.5910261847289358,
+      "rebalance_buy_cash": 0.4873050420005746
+    },
+    "forced_end_trade_keys": 149
+  },
+  "weekly_switch": {
+    "mode": "soft",
+    "attack_params_path": "归档_20260106_稳健版/params/u192_monthly_attack_core1_corr098_fee1bp.json",
+    "defense_params_path": "归档_20260106_稳健版/params/u192_monthly_candidate50_valSelect_2019-01-01_2021-12-31_2022-01-01_2023-12-31_2024-01-01_2025-12-31_20260112_074848.json",
+    "weekly_000905_path": "指数策略/processed_weekly/000905_weekly.csv",
+    "adx_th": 40.0,
+    "rule": "if down_short==1 and weekly_ADX<adx_th -> defense else attack",
+    "state_counts": {
+      "attack": 150,
+      "defense": 57
+    },
+    "turnover_attack": 0.9791666666666666,
+    "turnover_defense": 0.9583333333333334
+  },
+  "inputs": {
+    "frequency": "monthly",
+    "rebalance_timing": "period_end",
+    "pool_size": 4,
+    "core_slots": 1,
+    "corr_threshold": 0.98,
+    "corr_lookback": 120,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "min_hold_rebalances": 2,
+    "cash_annual_rate": 0.015,
+    "single_side_fee": 0.0001
+  },
+  "counts": {
+    "calendar_days": 984,
+    "positions_rows": 3936,
+    "trades_rows": 258,
+    "selection_rows": 207,
+    "weekly_gate_rows": 207
+  }
+}

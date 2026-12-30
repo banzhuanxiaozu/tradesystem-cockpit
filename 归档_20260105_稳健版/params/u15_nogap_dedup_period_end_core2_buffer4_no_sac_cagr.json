@@ -1,0 +1,105 @@
+{
+  "name": "U15无断点去同质-季度轮动(no_sac_cagr)",
+  "created_at": "2026-01-05",
+  "universe": [
+    "931494",
+    "399293",
+    "980017",
+    "H30182",
+    "000941",
+    "399296",
+    "930721",
+    "931079",
+    "931087",
+    "931160",
+    "931187",
+    "931380",
+    "932000",
+    "H30270",
+    "H30590"
+  ],
+  "pool_size": 4,
+  "frequency": "quarterly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 2,
+    "buffer": 4,
+    "corr_lookback": 250,
+    "corr_threshold": 0.9,
+    "corr_with_core": false,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 504,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "weights": {
+      "poshold": 0.1632716307904931,
+      "mom120": 0.2002740848837995,
+      "mom20": 0.2756521225852621,
+      "liquidity": 0.05386056285425401,
+      "amt_ratio": 0.08618608046904269,
+      "crowding": 0.03349178689434102,
+      "vol60": 0.06251827131402007,
+      "str_mean": 0.007065028972869097,
+      "str_tstat": 0.04235701348843095,
+      "str_win": 0.06507174613351524,
+      "str_n": 0.01025167161397217
+    }
+  },
+  "benchmark_fixed4": [
+    "980017",
+    "H30182",
+    "931079",
+    "000941"
+  ],
+  "weights_source": {
+    "file": "归档_20260105_稳健版/xlsx/walk_forward_check_U15_nogap_dedup_period_end_core2_buffer4.xlsx",
+    "sheet": "weights",
+    "scenario": "no_sac_cagr",
+    "train_window": "2019-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  },
+  "asof_2025_12_31_next_quarter": {
+    "asof": "2025-12-31",
+    "prev_pool": {
+      "rebalance_date": "2025-10-09",
+      "decision_date": "2025-09-30",
+      "core": [
+        "000941",
+        "931494"
+      ],
+      "satellite": [
+        "931187",
+        "980017"
+      ],
+      "selected": [
+        "000941",
+        "931494",
+        "931187",
+        "980017"
+      ]
+    },
+    "core": [
+      "931079",
+      "930721"
+    ],
+    "satellite": [
+      "980017",
+      "931160"
+    ],
+    "selected": [
+      "931079",
+      "930721",
+      "980017",
+      "931160"
+    ]
+  },
+  "notes": [
+    "该参数集对应：季度(period_end)选4，动态核心/卫星(core_slots=2)，buffer=4降低无意义换池，相关性阈值0.90用于去同质。",
+    "weights 来自 walk-forward 训练窗(2019-2021)拟合，测试窗(2022-2025)冻结。"
+  ]
+}

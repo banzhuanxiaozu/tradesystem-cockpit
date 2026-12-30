@@ -1,0 +1,68 @@
+{
+  "name": "U192月度轮动-候选池Top50(effectiveness_rank)-max_calmar权重(Train2016-2021,OHLCclean,corr0.95,delta0)",
+  "created_at": "2026-01-08",
+  "universe_source": {
+    "type": "trades_xlsx_all_codes",
+    "file": "交易明细_20260103_211114_clean_ohlc.xlsx",
+    "note": "已剔除买入日OHLC缺失的1470笔交易，仅在买入日OHLC齐全的样本上训练/回测"
+  },
+  "pool_size": 4,
+  "frequency": "monthly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "corr_lookback": 120,
+    "corr_threshold": 0.95,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 1095,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "min_hold_rebalances": 2,
+    "candidate_pool": {
+      "enabled": true,
+      "pool_size": 50,
+      "method": "effectiveness_rank",
+      "min_trades": 10,
+      "max_stale_days": 10,
+      "min_close_obs": 252,
+      "effectiveness_rank_weights": {
+        "str_mean": 0.4,
+        "str_tstat": 0.3,
+        "str_win": 0.2,
+        "str_n": 0.1
+      }
+    },
+    "weights": {
+      "poshold": 0.017790526699209153,
+      "pos50_share": 0.09692544767281517,
+      "pos20_share": 0.32258556638839913,
+      "pos_flip50": 0.04667127961442429,
+      "mom120": 0.008833589407669805,
+      "mom20": 0.10798128858180969,
+      "liquidity": 0.007502726309760883,
+      "amt_ratio": 0.01882591934744859,
+      "crowding": 0.044958173310793704,
+      "vol60": 0.03880331834182473,
+      "str_mean": 0.0678810647193965,
+      "str_tstat": 0.015279118589686805,
+      "str_win": 0.1416339357874714,
+      "str_n": 0.06432704422829012
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/walk_forward_overfit_u192_train2016_2021_candidate50_thr095_delta0_OHLCclean_trials600_20260108.xlsx",
+    "sheet": "weights",
+    "scenario": "max_calmar",
+    "train_window": "2016-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  }
+}
+

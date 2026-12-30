@@ -1,0 +1,143 @@
+{
+  "name": "U37月度轮动-稳健版(no_sac_cagr)__monthly_bestCAGR_minHold0",
+  "created_at": "2026-01-07",
+  "universe": [
+    "000685",
+    "000941",
+    "000993",
+    "399006",
+    "399102",
+    "399293",
+    "399296",
+    "399673",
+    "930598",
+    "930601",
+    "930651",
+    "930652",
+    "930708",
+    "930713",
+    "930721",
+    "930726",
+    "930851",
+    "930902",
+    "930986",
+    "930997",
+    "931079",
+    "931087",
+    "931160",
+    "931187",
+    "931380",
+    "931461",
+    "931494",
+    "932000",
+    "980017",
+    "990001",
+    "H30007",
+    "H30182",
+    "H30184",
+    "H30202",
+    "H30257",
+    "H30270",
+    "H30590"
+  ],
+  "pool_size": 4,
+  "frequency": "monthly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "corr_lookback": 120,
+    "corr_threshold": 0.9,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 504,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "weights": {
+      "poshold": 0.04460683014510291,
+      "pos50_share": 0.05662688563889035,
+      "pos20_share": 0.02293419171354167,
+      "pos_flip50": 0.03170184219166108,
+      "mom120": 0.1126041096149454,
+      "mom20": 0.1730789255943757,
+      "liquidity": 0.01216545938975524,
+      "amt_ratio": 0.04962173636761422,
+      "crowding": 0.1107808611525538,
+      "vol60": 0.0025827252143267,
+      "str_mean": 0.04622601921142343,
+      "str_tstat": 0.01646718479482929,
+      "str_win": 0.01274183809990632,
+      "str_n": 0.3078613908710741
+    },
+    "min_hold_rebalances": 0
+  },
+  "metrics": {
+    "train": {
+      "cagr": 0.3068417555908796,
+      "max_drawdown": -0.1539290061435786,
+      "trades": 174,
+      "turnover_per_rebalance": 0.7714285714285715
+    },
+    "test": {
+      "cagr": 0.2246316946742992,
+      "max_drawdown": -0.1656513927548746,
+      "trades": 219,
+      "turnover_per_rebalance": 1.212765957446809
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/walk_forward_overfit_U37_posStable_buffer4_delta005_20260106_081047.xlsx",
+    "sheet": "weights",
+    "scenario": "no_sac_cagr",
+    "train_window": "2019-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  },
+  "asof_2025_12_31_next_quarter": {
+    "prev_pool": {
+      "rebalance_date": "2025-12-01",
+      "decision_date": "2025-11-28",
+      "core": [
+        "399293",
+        "930997",
+        "931160"
+      ],
+      "satellite": [
+        "000941"
+      ],
+      "selected": [
+        "399293",
+        "930997",
+        "931160",
+        "000941"
+      ]
+    },
+    "asof": "2025-12-31",
+    "core": [
+      "930997",
+      "931160",
+      "930986"
+    ],
+    "satellite": [
+      "399296"
+    ],
+    "selected": [
+      "930997",
+      "931160",
+      "930986",
+      "399296"
+    ]
+  },
+  "notes": [
+    "U37 月度轮动（period_end）：每月选 4（3核+1卫星），只执行池内指数的交易明细信号。",
+    "去同质：corr_threshold=0.90 + corr_lookback=120 + corr_with_core=True。",
+    "降换池：buffer=6（min_hold=0，score_keep_delta=0）。",
+    "weights 固定来自 2019-2021 训练窗（walk_forward_overfit_check.py），2022-2025 OOS 验证。",
+    "best by test_cagr（grid search, min_hold=0）：buffer=6, delta=0.00, corr_lb=120, corr_thr=0.90。"
+  ]
+}

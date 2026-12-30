@@ -1,0 +1,29 @@
+# macOS (Apple Silicon) requirements for tradesystem + update
+numpy
+pandas
+scipy
+pyarrow
+
+requests
+openpyxl
+tqdm
+psutil
+joblib
+
+tushare
+akshare
+
+scikit-learn
+hmmlearn
+numba
+
+matplotlib
+mplfinance
+plotly
+
+PyQt6
+
+# Optional-but-supported features (keep to preserve full UI functionality)
+qdarkstyle
+cozepy
+

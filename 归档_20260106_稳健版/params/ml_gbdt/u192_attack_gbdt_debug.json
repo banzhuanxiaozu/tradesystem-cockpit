@@ -1,0 +1,53 @@
+{
+  "name": "U192-monthly-attack-GBDT-score-model",
+  "created_at": "2026-01-10 23:12:43",
+  "base_params": "归档_20260106_稳健版/params/u192_monthly_attack_core1_corr098_fee1bp.json",
+  "trades": "归档_20260106_稳健版/trades/交易明细_generated_position_fee1bp_to20260109.xlsx",
+  "processed_dir": "指数策略/processed_data",
+  "features": [
+    "poshold",
+    "pos50_share",
+    "pos20_share",
+    "pos_flip50",
+    "mom120",
+    "mom20",
+    "liquidity",
+    "amt_ratio",
+    "crowding",
+    "vol60",
+    "str_mean",
+    "str_tstat",
+    "str_win",
+    "str_n"
+  ],
+  "label": "flat-start single-index strategy MTM return",
+  "candidate_pool": {
+    "method": "effectiveness_rank",
+    "topk": 50,
+    "min_trades": 10,
+    "max_stale_days": 10,
+    "min_close_obs": 252,
+    "effectiveness_rank_weights": {
+      "str_mean": 0.4,
+      "str_tstat": 0.3,
+      "str_win": 0.2,
+      "str_n": 0.1
+    }
+  },
+  "best_params": {
+    "max_depth": 5,
+    "learning_rate": 0.08,
+    "max_iter": 600,
+    "min_samples_leaf": 100,
+    "l2_regularization": 0.1,
+    "val_avg_topk_y": -0.0013532194852958635,
+    "val_pos_ratio": 0.391304347826087,
+    "val_periods": 23
+  },
+  "selection_metric": {
+    "val_avg_topk_y": -0.0013532194852958635,
+    "topk": 4
+  },
+  "model_path": "归档_20260106_稳健版/params/ml_gbdt/u192_attack_gbdt_debug.joblib",
+  "report_xlsx": "归档_20260106_稳健版/xlsx/ml_gbdt/train_u192_attack_gbdt_debug.xlsx"
+}

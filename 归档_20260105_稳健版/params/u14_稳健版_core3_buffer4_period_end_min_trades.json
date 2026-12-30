@@ -1,0 +1,105 @@
+{
+  "name": "U14季度轮动-稳健版(min_trades)",
+  "created_at": "2026-01-05",
+  "universe": [
+    "980017",
+    "931494",
+    "930986",
+    "H30182",
+    "930652",
+    "930713",
+    "931079",
+    "930997",
+    "000941",
+    "930708",
+    "930598",
+    "930726",
+    "H30270",
+    "932000"
+  ],
+  "pool_size": 4,
+  "frequency": "quarterly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 3,
+    "buffer": 4,
+    "corr_lookback": 250,
+    "corr_threshold": 0.9,
+    "corr_with_core": false,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 504,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "weights": {
+      "poshold": 0.043601,
+      "mom120": 0.031851,
+      "mom20": 0.076115,
+      "liquidity": 0.222362,
+      "amt_ratio": 0.049137,
+      "crowding": 0.364759,
+      "vol60": 0.024037,
+      "str_mean": 0.113578,
+      "str_tstat": 0.008781,
+      "str_win": 0.055911,
+      "str_n": 0.009868
+    }
+  },
+  "benchmark_fixed4": [
+    "980017",
+    "H30182",
+    "931079",
+    "000941"
+  ],
+  "weights_source": {
+    "file": "归档_20260105_稳健版/xlsx/walk_forward_check_U14_period_end_core3_buffer4.xlsx",
+    "sheet": "weights",
+    "scenario": "min_trades",
+    "train_window": "2019-01-01..2021-12-31",
+    "test_window": "2022-01-01..2025-12-31"
+  },
+  "asof_2025_12_31_next_quarter": {
+    "asof": "2025-12-31",
+    "prev_pool": {
+      "rebalance_date": "2025-10-09",
+      "decision_date": "2025-09-30",
+      "core": [
+        "980017",
+        "930708",
+        "000941"
+      ],
+      "satellite": [
+        "930997"
+      ],
+      "selected": [
+        "980017",
+        "930708",
+        "000941",
+        "930997"
+      ]
+    },
+    "core": [
+      "980017",
+      "000941",
+      "930986"
+    ],
+    "satellite": [
+      "930713"
+    ],
+    "selected": [
+      "980017",
+      "000941",
+      "930986",
+      "930713"
+    ]
+  },
+  "notes": [
+    "该参数集对应：季度(period_end)选4，3核+1卫星，buffer=4降低无意义换池，相关性阈值0.90用于去同质。",
+    "weights 来自 walk-forward 训练窗(2019-2021)拟合，测试窗(2022-2025)冻结；用于实盘建议固定该权重，不要每期重训。",
+    "MaxDD 口径为“峰值到谷值”，不是“相对初始净值回撤”。"
+  ]
+}

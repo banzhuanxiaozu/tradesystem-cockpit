@@ -1,0 +1,89 @@
+{
+  "name": "U192-monthly-attack-GBDT-score-model",
+  "created_at": "2026-01-11 07:19:07",
+  "base_params": "归档_20260106_稳健版/params/u192_monthly_attack_core1_corr098_fee1bp.json",
+  "trades": "归档_20260106_稳健版/trades/交易明细_generated_position_fee1bp_to20260109.xlsx",
+  "processed_dir": "指数策略/processed_data",
+  "feature_set": "base14",
+  "features": [
+    "poshold",
+    "pos50_share",
+    "pos20_share",
+    "pos_flip50",
+    "mom120",
+    "mom20",
+    "liquidity",
+    "amt_ratio",
+    "crowding",
+    "vol60",
+    "str_mean",
+    "str_tstat",
+    "str_win",
+    "str_n"
+  ],
+  "indicator_features": [
+    "poshold",
+    "pos50_share",
+    "pos20_share",
+    "pos_flip50",
+    "mom120",
+    "mom20",
+    "liquidity",
+    "amt_ratio",
+    "crowding",
+    "vol60"
+  ],
+  "label": "flat-start single-index strategy MTM return",
+  "candidate_pool": {
+    "method": "effectiveness_rank",
+    "topk": 50,
+    "min_trades": 10,
+    "max_stale_days": 10,
+    "min_close_obs": 252,
+    "effectiveness_rank_weights": {
+      "str_mean": 0.4,
+      "str_tstat": 0.3,
+      "str_win": 0.2,
+      "str_n": 0.1
+    }
+  },
+  "best_params": {
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "max_iter": 400,
+    "min_samples_leaf": 50,
+    "l2_regularization": 0.0,
+    "val_cagr": 0.04843802291506516,
+    "val_max_drawdown": -0.11338188100409208,
+    "val_calmar": 0.4272113188289492,
+    "val_trades": 111,
+    "val_turnover": 0.9565217391304348
+  },
+  "selection_metric": {
+    "val_calmar": 0.4272113188289492,
+    "objective": "simulate_periodic_pool_mtm(val_window)"
+  },
+  "model_path": "归档_20260106_稳健版/params/ml_gbdt/u192_attack_gbdt_20260111_071907.joblib",
+  "report_xlsx": "归档_20260106_稳健版/xlsx/ml_gbdt/train_u192_attack_gbdt_20260111_071907.xlsx",
+  "val_baseline": {
+    "cagr": 0.07799361101934044,
+    "max_drawdown": -0.07292879416900744,
+    "calmar": 1.0694487946502398,
+    "trades": 107,
+    "turnover": 0.8260869565217391
+  },
+  "test_baseline": {
+    "cagr": 0.37349493633131425,
+    "max_drawdown": -0.10008260897933907,
+    "calmar": 3.731866506481841,
+    "trades": 106,
+    "turnover": 1.0
+  },
+  "test_candidate": {
+    "cagr": 0.22961931615044606,
+    "max_drawdown": -0.11889678200122,
+    "calmar": 1.9312492086462856,
+    "trades": 138,
+    "turnover": 0.9565217391304348
+  }
+}

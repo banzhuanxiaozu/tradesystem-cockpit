@@ -1,0 +1,54 @@
+{
+  "name": "U192月度轮动-攻势版ABC(节流+主线软偏置+过热惩罚)",
+  "created_at": "2026-01-09",
+  "kama_regime": {
+    "use_hs300_filter": true,
+    "low_z": -0.8,
+    "high_z": 0.8,
+    "slope_days": 20
+  },
+  "dynamic_mapping": {
+    "center": 0.5,
+    "buffer_amp": 6,
+    "delta_amp": 0.05,
+    "minhold_amp": 2
+  },
+  "throttle_mapping": {
+    "core_slots_by_hs300": {
+      "risk_on": 1,
+      "transition": 1,
+      "risk_off": 2
+    },
+    "corr_threshold_by_hs300": {
+      "risk_on": 0.98,
+      "transition": 0.97,
+      "risk_off": 0.95
+    }
+  },
+  "mainline_filter": {
+    "enabled": false,
+    "active_regimes": [
+      "spring",
+      "summer"
+    ]
+  },
+  "mainline_bonus": {
+    "enabled": true,
+    "active_regimes": [
+      "spring",
+      "summer"
+    ],
+    "bonus": 0.02
+  },
+  "overheat_penalty": {
+    "enabled": true,
+    "crowding_bad_th": 0.9,
+    "mom_th": 0.8,
+    "amt_th": 0.8,
+    "penalty": 0.03,
+    "risk_off_mul": 1.5,
+    "risk_on_mul": 0.8,
+    "neutral_mul": 1.0
+  }
+}
+

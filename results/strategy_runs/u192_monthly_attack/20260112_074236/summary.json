@@ -1,0 +1,75 @@
+{
+  "metrics": {
+    "total_return": 0.9925794019897214,
+    "cagr": 0.1872652541854789,
+    "max_drawdown": -0.10431281719063379,
+    "calmar": 1.7952276549414619,
+    "ulcer_index": 0.046679922027818295,
+    "max_tuw_days": 222.0,
+    "avg_tuw_days": 30.483870967741936,
+    "recovery_days_from_trough": 183.0,
+    "tuw_days_peak_to_recover": 294.0
+  },
+  "metrics_live": {
+    "total_return": 0.9927786798577074,
+    "cagr": 0.1872948162657102,
+    "max_drawdown": -0.10431281719063379,
+    "calmar": 1.7955110532910366,
+    "ulcer_index": 0.046679865792880464,
+    "max_tuw_days": 222.0,
+    "avg_tuw_days": 30.483870967741936,
+    "recovery_days_from_trough": 183.0,
+    "tuw_days_peak_to_recover": 294.0
+  },
+  "executed_trades": 245,
+  "turnover_per_rebalance_avg": 1.0,
+  "trades_by_year": {
+    "2022": 45,
+    "2023": 50,
+    "2024": 74,
+    "2025": 50
+  },
+  "portfolio": {
+    "monthly_eqw_rebalance": true,
+    "single_side_fee": 0.0001,
+    "cash_annual_rate": 0.015,
+    "rebalance_stats": {
+      "signal_opens": 245.0,
+      "signal_closes": 245.0,
+      "rebalance_events": 49.0,
+      "rebalance_buys": 48.0,
+      "rebalance_sells": 48.0,
+      "rebalance_sell_notional": 0.5732297226971447,
+      "rebalance_buy_cash": 0.48222839567275066
+    },
+    "rebalance_stats_live": {
+      "signal_opens": 245.0,
+      "signal_closes": 241.0,
+      "rebalance_events": 49.0,
+      "rebalance_buys": 48.0,
+      "rebalance_sells": 48.0,
+      "rebalance_sell_notional": 0.5732297226971447,
+      "rebalance_buy_cash": 0.48222839567275066
+    },
+    "forced_end_trade_keys": 163
+  },
+  "inputs": {
+    "frequency": "monthly",
+    "rebalance_timing": "period_end",
+    "pool_size": 4,
+    "core_slots": 1,
+    "corr_threshold": 0.98,
+    "corr_lookback": 120,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "min_hold_rebalances": 2,
+    "cash_annual_rate": 0.015,
+    "single_side_fee": 0.0001
+  },
+  "counts": {
+    "calendar_days": 1015,
+    "positions_rows": 4060,
+    "trades_rows": 245,
+    "selection_rows": 49
+  }
+}

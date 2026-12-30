@@ -1,0 +1,46 @@
+{
+  "name": "U192月度轮动-攻势版(主线软偏置)",
+  "created_at": "2026-01-10",
+  "kama_regime": {
+    "use_hs300_filter": false,
+    "low_z": -0.8,
+    "high_z": 0.8,
+    "slope_days": 20
+  },
+  "dynamic_mapping": {
+    "center": 0.5,
+    "buffer_amp": 0,
+    "delta_amp": 0.0,
+    "minhold_amp": 0
+  },
+  "throttle_mapping": {
+    "core_slots_by_hs300": {},
+    "corr_threshold_by_hs300": {}
+  },
+  "mainline_filter": {
+    "enabled": false,
+    "active_regimes": [
+      "spring",
+      "summer"
+    ]
+  },
+  "mainline_bonus": {
+    "enabled": true,
+    "active_regimes": [
+      "spring",
+      "summer"
+    ],
+    "bonus": 0.2
+  },
+  "overheat_penalty": {
+    "enabled": false,
+    "crowding_bad_th": 0.9,
+    "mom_th": 0.8,
+    "amt_th": 0.8,
+    "penalty": 0.03,
+    "risk_off_mul": 1.5,
+    "risk_on_mul": 0.8,
+    "neutral_mul": 1.0
+  }
+}
+

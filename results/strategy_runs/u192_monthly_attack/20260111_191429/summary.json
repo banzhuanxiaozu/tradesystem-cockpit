@@ -1,0 +1,40 @@
+{
+  "metrics": {
+    "total_return": 1.500830174525082,
+    "cagr": 0.2563597404199638,
+    "max_drawdown": -0.10334210623364926,
+    "calmar": 2.4806901055447077,
+    "ulcer_index": 0.04663336936538332,
+    "max_tuw_days": 227.0,
+    "avg_tuw_days": 26.714285714285715,
+    "recovery_days_from_trough": 95.0,
+    "tuw_days_peak_to_recover": 172.0
+  },
+  "executed_trades": 217,
+  "turnover_per_rebalance_avg": 0.8958333333333334,
+  "trades_by_year": {
+    "2022": 56,
+    "2023": 52,
+    "2024": 64,
+    "2025": 45
+  },
+  "inputs": {
+    "frequency": "monthly",
+    "rebalance_timing": "period_end",
+    "pool_size": 4,
+    "core_slots": 1,
+    "corr_threshold": 0.98,
+    "corr_lookback": 120,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "min_hold_rebalances": 2,
+    "cash_annual_rate": 0.015,
+    "single_side_fee": 0.0001
+  },
+  "counts": {
+    "calendar_days": 1015,
+    "positions_rows": 4060,
+    "trades_rows": 217,
+    "selection_rows": 49
+  }
+}

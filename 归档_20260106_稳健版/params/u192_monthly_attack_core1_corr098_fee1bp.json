@@ -1,0 +1,72 @@
+{
+  "name": "U192月度轮动-攻势版(core1,corr0.98)",
+  "created_at": "2026-01-09 19:20:49",
+  "universe_source": {
+    "type": "trades_xlsx_all_codes",
+    "file": "交易明细_20260103_211114_clean_ohlc.xlsx"
+  },
+  "pool_size": 4,
+  "frequency": "monthly",
+  "rebalance_timing": "period_end",
+  "selection": {
+    "core_slots": 1,
+    "buffer": 6,
+    "score_keep_delta": 0.0,
+    "min_hold_rebalances": 2,
+    "corr_lookback": 120,
+    "corr_threshold": 0.98,
+    "corr_with_core": true,
+    "smooth_window": 20,
+    "poshold_source": "position_opt_hold",
+    "position_hold_threshold": 50.0,
+    "strategy_features": {
+      "str_lookback_days": 1095,
+      "str_shrink_k": 10.0,
+      "str_min_trades_tstat": 5,
+      "elig_min_trades": 0
+    },
+    "candidate_pool": {
+      "enabled": true,
+      "pool_size": 50,
+      "method": "effectiveness_rank",
+      "min_trades": 10,
+      "max_stale_days": 10,
+      "min_close_obs": 252,
+      "min_expect": 0.007,
+      "min_tstat": 2.0,
+      "w_eff": 0.65,
+      "effectiveness_rank_weights": {
+        "str_mean": 0.4,
+        "str_tstat": 0.3,
+        "str_win": 0.2,
+        "str_n": 0.1
+      }
+    },
+    "weights": {
+      "poshold": 0.008694603892120135,
+      "pos50_share": 0.06561575220729507,
+      "pos20_share": 0.27289202479676317,
+      "pos_flip50": 0.014402221303738201,
+      "mom120": 0.03607688260469875,
+      "mom20": 0.1198371439401976,
+      "liquidity": 0.14221858341667978,
+      "amt_ratio": 0.06105778385343517,
+      "crowding": 0.03745212789611191,
+      "vol60": 0.003294103152381893,
+      "str_mean": 0.0066735578869000604,
+      "str_tstat": 0.12071639424310668,
+      "str_win": 0.05768231495194925,
+      "str_n": 0.05338650585462241
+    }
+  },
+  "weights_source": {
+    "file": "归档_20260106_稳健版/xlsx/wf_valSelect_train2016_2021_val2022_2023_test2024_2025_robustCalmar_trainDD007_trials600_20260108.xlsx",
+    "sheet": "weights"
+  },
+  "windows": {
+    "train": "2016-01-01..2021-12-31",
+    "val": "2022-01-01..2023-12-31",
+    "test": "2024-01-01..2025-12-31"
+  },
+  "fee_assumption": "single_side_fee=0.0001 (fee already applied in trades factors)"
+}
